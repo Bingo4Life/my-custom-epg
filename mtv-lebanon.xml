@@ -1,30 +1,391 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="My Custom EPG">
-
+<?xml version='1.0' encoding='UTF-8'?>
+<tv generator-info-name="My Custom MTV Lebanon EPG">
   <channel id="mtv.lebanon">
     <display-name>MTV Lebanon</display-name>
     <display-name>MTV Lebanon HD</display-name>
   </channel>
-
-  <programme start="20261225180000 +0200"
-             stop="20261225190000 +0200"
-             channel="mtv.lebanon">
-    <title>Test Programme 1</title>
-    <desc>Custom MTV Lebanon EPG test entry.</desc>
+  <programme start="20261225073000 +0200" stop="20261225080000 +0200" channel="mtv.lebanon">
+    <title>Press Review</title>
+    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
   </programme>
-
-  <programme start="20261225190000 +0200"
-             stop="20261225200000 +0200"
-             channel="mtv.lebanon">
-    <title>Test Programme 2</title>
-    <desc>Custom MTV Lebanon EPG test entry.</desc>
+  <programme start="20261225080000 +0200" stop="20261225083500 +0200" channel="mtv.lebanon">
+    <title>Morning News</title>
+    <desc>Start your day with all the important developments through the morning bulletin</desc>
   </programme>
-
-  <programme start="20261225200000 +0200"
-             stop="20261225210000 +0200"
-             channel="mtv.lebanon">
-    <title>Test Programme 3</title>
-    <desc>Custom MTV Lebanon EPG test entry.</desc>
+  <programme start="20261225083500 +0200" stop="20261225140000 +0200" channel="mtv.lebanon">
+    <title>ALIVE</title>
+    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
   </programme>
+  <programme start="20261225140000 +0200" stop="20261225150000 +0200" channel="mtv.lebanon">
+    <title>Midday News</title>
+    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+  </programme>
+  <programme start="20261225150000 +0200" stop="20261225161500 +0200" channel="mtv.lebanon">
+    <title>Beirut Al Yawm</title>
+    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+  </programme>
+  <programme start="20261225161500 +0200" stop="20261225164500 +0200" channel="mtv.lebanon">
+    <title>Esmi Malak</title>
+    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
+  </programme>
+  <programme start="20261225164500 +0200" stop="20261225172000 +0200" channel="mtv.lebanon">
+    <title>Emm El Banet</title>
+    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+  </programme>
+  <programme start="20261225172000 +0200" stop="20261225184500 +0200" channel="mtv.lebanon">
+    <title>Hiba Tawaji - Christmas Around the world</title>
+    <desc>A festive concert featuring Hiba Tawaji performing beloved Christmas songs and traditional hymns from around the world, capturing the magic, joy, and spiritual essence of the Christmas season.</desc>
+  </programme>
+  <programme start="20261225184500 +0200" stop="20261225200000 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20261225200000 +0200" stop="20261225203000 +0200" channel="mtv.lebanon">
+    <title>Prime Time News</title>
+    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+  </programme>
+  <programme start="20261225203000 +0200" stop="20261225213000 +0200" channel="mtv.lebanon">
+    <title>Ekhir Risele</title>
+    <desc>This is the story of Haig Manjourian. He was born to a Lebanese mother and an Armenian father who held a Syrian nationality. Haig became stateless as a result of his father never transmitting his nationality to his children.
 
+Haig, a talented painter, lived in Zalqa, Lebanon with his parents and three siblings. At 12 years old, Haig&amp;rsquo;s mother sent him to a Mekhitarist Armenian monastery to become a monk after his father&amp;rsquo;s death. He went to Rome using a fake passport, assuming the name of Tony Chehade Iskandar. From 1984to 1989, Haig lived in a monastery in venice and frequently sent letters to his mother. After visiting his family in 1990, he went back to Rome and was never heard from to this day.</desc>
+  </programme>
+  <programme start="20261225213000 +0200" stop="20261225235900 +0200" channel="mtv.lebanon">
+    <title>Kell El Ossa</title>
+    <desc>Kel El Ossa is a dynamic talk show that brings together seven anchors, each specializing in a different field, to deliver diverse perspectives on the latest news and trends. Covering social issues, politics, fashion, sports, and more, the program offers viewers a complete picture of current events.</desc>
+  </programme>
+  <programme start="20261225235900 +0200" stop="20261226073000 +0200" channel="mtv.lebanon">
+    <title>Midnight News</title>
+    <desc>Midnight News</desc>
+  </programme>
+  <programme start="20261226073000 +0200" stop="20261226080000 +0200" channel="mtv.lebanon">
+    <title>Press Review</title>
+    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+  </programme>
+  <programme start="20261226080000 +0200" stop="20261226083500 +0200" channel="mtv.lebanon">
+    <title>Morning News</title>
+    <desc>Start your day with all the important developments through the morning bulletin</desc>
+  </programme>
+  <programme start="20261226083500 +0200" stop="20261226140000 +0200" channel="mtv.lebanon">
+    <title>ALIVE</title>
+    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+  </programme>
+  <programme start="20261226140000 +0200" stop="20261226150000 +0200" channel="mtv.lebanon">
+    <title>Midday News</title>
+    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+  </programme>
+  <programme start="20261226150000 +0200" stop="20261226161500 +0200" channel="mtv.lebanon">
+    <title>Beirut Al Yawm</title>
+    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+  </programme>
+  <programme start="20261226161500 +0200" stop="20261226164500 +0200" channel="mtv.lebanon">
+    <title>Esmi Malak</title>
+    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
+  </programme>
+  <programme start="20261226164500 +0200" stop="20261226174500 +0200" channel="mtv.lebanon">
+    <title>Kell El Ossa</title>
+    <desc>Kel El Ossa is a dynamic talk show that brings together seven anchors, each specializing in a different field, to deliver diverse perspectives on the latest news and trends. Covering social issues, politics, fashion, sports, and more, the program offers viewers a complete picture of current events.</desc>
+  </programme>
+  <programme start="20261226174500 +0200" stop="20261226200000 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20261226200000 +0200" stop="20261226204000 +0200" channel="mtv.lebanon">
+    <title>Prime Time News</title>
+    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+  </programme>
+  <programme start="20261226204000 +0200" stop="20261226213000 +0200" channel="mtv.lebanon">
+    <title>One Love</title>
+    <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values. 
+
+Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university. 
+
+Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals. 
+
+As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds. 
+
+It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
+  </programme>
+  <programme start="20261226213000 +0200" stop="20261226235900 +0200" channel="mtv.lebanon">
+    <title>Decathlon Lebanese Basketball League</title>
+    <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
+  </programme>
+  <programme start="20261226235900 +0200" stop="20261227073000 +0200" channel="mtv.lebanon">
+    <title>Midnight News</title>
+    <desc>Midnight News</desc>
+  </programme>
+  <programme start="20261227073000 +0200" stop="20261227080000 +0200" channel="mtv.lebanon">
+    <title>Press Review</title>
+    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+  </programme>
+  <programme start="20261227080000 +0200" stop="20261227083500 +0200" channel="mtv.lebanon">
+    <title>Morning News</title>
+    <desc>Start your day with all the important developments through the morning bulletin</desc>
+  </programme>
+  <programme start="20261227083500 +0200" stop="20261227140000 +0200" channel="mtv.lebanon">
+    <title>ALIVE</title>
+    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+  </programme>
+  <programme start="20261227140000 +0200" stop="20261227150000 +0200" channel="mtv.lebanon">
+    <title>Midday News</title>
+    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+  </programme>
+  <programme start="20261227150000 +0200" stop="20261227161500 +0200" channel="mtv.lebanon">
+    <title>Beirut Al Yawm</title>
+    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+  </programme>
+  <programme start="20261227161500 +0200" stop="20261227164500 +0200" channel="mtv.lebanon">
+    <title>Esmi Malak</title>
+    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
+  </programme>
+  <programme start="20261227164500 +0200" stop="20261227184500 +0200" channel="mtv.lebanon">
+    <title>Emm El Banet</title>
+    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+  </programme>
+  <programme start="20261227184500 +0200" stop="20261227194500 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20261227194500 +0200" stop="20261227203000 +0200" channel="mtv.lebanon">
+    <title>Prime Time News</title>
+    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+  </programme>
+  <programme start="20261227203000 +0200" stop="20261227235900 +0200" channel="mtv.lebanon">
+    <title>Dancing with the Stars</title>
+    <desc>Dancing with the Stars returns to MTV Lebanon for its highly anticipated fifth season, having kicked off on November 15, 2026. 
+
+As the official Arab adaptation of the BBC's global hit format "Strictly Come Dancing" produced in over 60 territories worldwide the show pairs beloved regional celebrities with professional dancers to compete in spectacular live ballroom and Latin routines for the ultimate trophy.</desc>
+  </programme>
+  <programme start="20261227235900 +0200" stop="20261228073000 +0200" channel="mtv.lebanon">
+    <title>Midnight News</title>
+    <desc>Midnight News</desc>
+  </programme>
+  <programme start="20261228073000 +0200" stop="20261228080000 +0200" channel="mtv.lebanon">
+    <title>Press Review</title>
+    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+  </programme>
+  <programme start="20261228080000 +0200" stop="20261228083500 +0200" channel="mtv.lebanon">
+    <title>Morning News</title>
+    <desc>Start your day with all the important developments through the morning bulletin</desc>
+  </programme>
+  <programme start="20261228083500 +0200" stop="20261228140000 +0200" channel="mtv.lebanon">
+    <title>ALIVE</title>
+    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+  </programme>
+  <programme start="20261228140000 +0200" stop="20261228150000 +0200" channel="mtv.lebanon">
+    <title>Midday News</title>
+    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+  </programme>
+  <programme start="20261228150000 +0200" stop="20261228161500 +0200" channel="mtv.lebanon">
+    <title>Beirut Al Yawm</title>
+    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+  </programme>
+  <programme start="20261228161500 +0200" stop="20261228170000 +0200" channel="mtv.lebanon">
+    <title>Malaf El Yawm</title>
+    <desc>Ghada Eid, takes a closer look at today&amp;rsquo;s key issues, offering fresh perspectives on matters that affect everyone.</desc>
+  </programme>
+  <programme start="20261228170000 +0200" stop="20261228184500 +0200" channel="mtv.lebanon">
+    <title>Emm El Banet</title>
+    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+  </programme>
+  <programme start="20261228184500 +0200" stop="20261228194500 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20261228194500 +0200" stop="20261228203000 +0200" channel="mtv.lebanon">
+    <title>Prime Time News</title>
+    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+  </programme>
+  <programme start="20261228203000 +0200" stop="20261228213000 +0200" channel="mtv.lebanon">
+    <title>One Love</title>
+    <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values. 
+
+Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university. 
+
+Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals. 
+
+As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds. 
+
+It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
+  </programme>
+  <programme start="20261228213000 +0200" stop="20261228235900 +0200" channel="mtv.lebanon">
+    <title>Mesh Masrahiyeh</title>
+    <desc>&amp;ldquo;Mesh Masrahiyeh&amp;rdquo; is a youth-driven platform that brings together Lebanese voices from different regions, sects, and backgrounds to speak freely about a wide range of political and social issues.
+
+Through multiple discussions and real-time challenges, participants are pushed to move beyond slogans, express their ideas clearly, and engage with diverse perspectives.
+
+In addition to being a space for Lebanese youth, the platform also features various artistic performances that address different themes, creating a unique blend that is presented for the first time in a television format.</desc>
+  </programme>
+  <programme start="20261228235900 +0200" stop="20261229073000 +0200" channel="mtv.lebanon">
+    <title>Midnight News</title>
+    <desc>Midnight News</desc>
+  </programme>
+  <programme start="20261229073000 +0200" stop="20261229080000 +0200" channel="mtv.lebanon">
+    <title>Press Review</title>
+    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+  </programme>
+  <programme start="20261229080000 +0200" stop="20261229083500 +0200" channel="mtv.lebanon">
+    <title>Morning News</title>
+    <desc>Start your day with all the important developments through the morning bulletin</desc>
+  </programme>
+  <programme start="20261229083500 +0200" stop="20261229141500 +0200" channel="mtv.lebanon">
+    <title>ALIVE</title>
+    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+  </programme>
+  <programme start="20261229141500 +0200" stop="20261229150000 +0200" channel="mtv.lebanon">
+    <title>Midday News</title>
+    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+  </programme>
+  <programme start="20261229150000 +0200" stop="20261229161500 +0200" channel="mtv.lebanon">
+    <title>Beirut Al Yawm</title>
+    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+  </programme>
+  <programme start="20261229161500 +0200" stop="20261229174500 +0200" channel="mtv.lebanon">
+    <title>Emm El Banet</title>
+    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+  </programme>
+  <programme start="20261229174500 +0200" stop="20261229184500 +0200" channel="mtv.lebanon">
+    <title>Rannet El Eid</title>
+    <desc>Rannet El Eid is a festive entertainment show that brings the joy of Christmas into viewers  homes with exciting surprises and chances to win valuable prizes, all wrapped in the magic of the holiday season.</desc>
+  </programme>
+  <programme start="20261229184500 +0200" stop="20261229200000 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20261229200000 +0200" stop="20261229203000 +0200" channel="mtv.lebanon">
+    <title>Prime Time News</title>
+    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+  </programme>
+  <programme start="20261229203000 +0200" stop="20261229220000 +0200" channel="mtv.lebanon">
+    <title>One Love</title>
+    <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values. 
+
+Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university. 
+
+Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals. 
+
+As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds. 
+
+It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
+  </programme>
+  <programme start="20261229220000 +0200" stop="20261229222000 +0200" channel="mtv.lebanon">
+    <title>Shi 3a MTV</title>
+    <desc>Social comedy content that sheds light on life in Lebanon through a realistic, relatable approach, reflecting the daily challenges faced by society. It is presented in a comedic style that blends entertainment with meaningful messages, utilizing short, humorous sketches.</desc>
+  </programme>
+  <programme start="20261229222000 +0200" stop="20261229231500 +0200" channel="mtv.lebanon">
+    <title>Hakeh Sadek</title>
+    <desc>Honest talk with Dima It is a political analytical program of 30 minutes, during which it reviews the 3 most important events that occurred during the week. The media convergence, Dima Sadiq, the events in a scientific critical way, and the broad headlines are analyzed with a clear position on the ruling system.</desc>
+  </programme>
+  <programme start="20261229231500 +0200" stop="20261229235900 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20261229235900 +0200" stop="20261230073000 +0200" channel="mtv.lebanon">
+    <title>Midnight News</title>
+    <desc>Midnight News</desc>
+  </programme>
+  <programme start="20261230073000 +0200" stop="20261230080000 +0200" channel="mtv.lebanon">
+    <title>Press Review</title>
+    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+  </programme>
+  <programme start="20261230080000 +0200" stop="20261230083500 +0200" channel="mtv.lebanon">
+    <title>Morning News</title>
+    <desc>Start your day with all the important developments through the morning bulletin</desc>
+  </programme>
+  <programme start="20261230083500 +0200" stop="20261230140000 +0200" channel="mtv.lebanon">
+    <title>ALIVE</title>
+    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+  </programme>
+  <programme start="20261230140000 +0200" stop="20261230150000 +0200" channel="mtv.lebanon">
+    <title>Midday News</title>
+    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+  </programme>
+  <programme start="20261230150000 +0200" stop="20261230161500 +0200" channel="mtv.lebanon">
+    <title>Beirut Al Yawm</title>
+    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+  </programme>
+  <programme start="20261230161500 +0200" stop="20261230170000 +0200" channel="mtv.lebanon">
+    <title>Tahkik</title>
+    <desc>Weekly show that sheds light on a particular cause in Lebanon or abroad by investigating it from different aspects in search of the truth</desc>
+  </programme>
+  <programme start="20261230170000 +0200" stop="20261230174500 +0200" channel="mtv.lebanon">
+    <title>Emm El Banet</title>
+    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+  </programme>
+  <programme start="20261230174500 +0200" stop="20261230184500 +0200" channel="mtv.lebanon">
+    <title>Rannet El Eid</title>
+    <desc>Rannet El Eid is a festive entertainment show that brings the joy of Christmas into viewers  homes with exciting surprises and chances to win valuable prizes, all wrapped in the magic of the holiday season.</desc>
+  </programme>
+  <programme start="20261230184500 +0200" stop="20261230194500 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20261230194500 +0200" stop="20261230203000 +0200" channel="mtv.lebanon">
+    <title>Prime Time News</title>
+    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+  </programme>
+  <programme start="20261230203000 +0200" stop="20261230213000 +0200" channel="mtv.lebanon">
+    <title>One Love</title>
+    <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values. 
+
+Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university. 
+
+Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals. 
+
+As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds. 
+
+It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
+  </programme>
+  <programme start="20261230213000 +0200" stop="20261230235900 +0200" channel="mtv.lebanon">
+    <title>Decathlon Lebanese Basketball League</title>
+    <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
+  </programme>
+  <programme start="20261230235900 +0200" stop="20261231000000 +0200" channel="mtv.lebanon">
+    <title>Midnight News</title>
+    <desc>Midnight News</desc>
+  </programme>
+  <programme start="20261231000000 +0200" stop="20261231073000 +0200" channel="mtv.lebanon">
+    <title>Midnight Mass</title>
+    <desc>Midnight Mass</desc>
+  </programme>
+  <programme start="20261231073000 +0200" stop="20261231080000 +0200" channel="mtv.lebanon">
+    <title>Press Review</title>
+    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+  </programme>
+  <programme start="20261231080000 +0200" stop="20261231083500 +0200" channel="mtv.lebanon">
+    <title>Morning News</title>
+    <desc>Start your day with all the important developments through the morning bulletin</desc>
+  </programme>
+  <programme start="20261231083500 +0200" stop="20261231140000 +0200" channel="mtv.lebanon">
+    <title>ALIVE</title>
+    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+  </programme>
+  <programme start="20261231140000 +0200" stop="20261231150000 +0200" channel="mtv.lebanon">
+    <title>Midday News</title>
+    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+  </programme>
+  <programme start="20261231150000 +0200" stop="20261231161500 +0200" channel="mtv.lebanon">
+    <title>Beirut Al Yawm</title>
+    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+  </programme>
+  <programme start="20261231161500 +0200" stop="20261231173000 +0200" channel="mtv.lebanon">
+    <title>Emm El Banet</title>
+    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+  </programme>
+  <programme start="20261231173000 +0200" stop="20261231184500 +0200" channel="mtv.lebanon">
+    <title>Abeer Nehme Concert</title>
+    <desc>Abeer Nehme Concert</desc>
+  </programme>
+  <programme start="20261231184500 +0200" stop="20261231194500 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20261231194500 +0200" stop="20261231203000 +0200" channel="mtv.lebanon">
+    <title>Prime Time News</title>
+    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+  </programme>
+  <programme start="20261231203000 +0200" stop="20261231213000 +0200" channel="mtv.lebanon">
+    <title>Hek men ayyed</title>
+    <desc>A special Christmas evening bringing together Annabella Hilal, Georges Nehme, Marita El Hallani, Gilbert Rahbani, and Rafka Fares for a heartwarming celebration filled with music, laughter, and the magic of Christmas</desc>
+  </programme>
 </tv>
