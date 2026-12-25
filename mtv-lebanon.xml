@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="My Custom EPG">
+
+  <channel id="mtv.lebanon">
+    <display-name>MTV Lebanon</display-name>
+    <display-name>MTV Lebanon HD</display-name>
+  </channel>
+
+  <programme start="20261225180000 +0200"
+             stop="20261225190000 +0200"
+             channel="mtv.lebanon">
+    <title>Test Programme 1</title>
+    <desc>Custom MTV Lebanon EPG test entry.</desc>
+  </programme>
+
+  <programme start="20261225190000 +0200"
+             stop="20261225200000 +0200"
+             channel="mtv.lebanon">
+    <title>Test Programme 2</title>
+    <desc>Custom MTV Lebanon EPG test entry.</desc>
+  </programme>
+
+  <programme start="20261225200000 +0200"
+             stop="20261225210000 +0200"
+             channel="mtv.lebanon">
+    <title>Test Programme 3</title>
+    <desc>Custom MTV Lebanon EPG test entry.</desc>
+  </programme>
+
+</tv>
