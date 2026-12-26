@@ -4,60 +4,6 @@
     <display-name>MTV Lebanon</display-name>
     <display-name>MTV Lebanon HD</display-name>
   </channel>
-  <programme start="20261225073000 +0200" stop="20261225080000 +0200" channel="mtv.lebanon">
-    <title>Press Review</title>
-    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
-  </programme>
-  <programme start="20261225080000 +0200" stop="20261225083500 +0200" channel="mtv.lebanon">
-    <title>Morning News</title>
-    <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20261225083500 +0200" stop="20261225140000 +0200" channel="mtv.lebanon">
-    <title>ALIVE</title>
-    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
-  </programme>
-  <programme start="20261225140000 +0200" stop="20261225150000 +0200" channel="mtv.lebanon">
-    <title>Midday News</title>
-    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
-  </programme>
-  <programme start="20261225150000 +0200" stop="20261225161500 +0200" channel="mtv.lebanon">
-    <title>Beirut Al Yawm</title>
-    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
-  </programme>
-  <programme start="20261225161500 +0200" stop="20261225164500 +0200" channel="mtv.lebanon">
-    <title>Esmi Malak</title>
-    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
-  </programme>
-  <programme start="20261225164500 +0200" stop="20261225172000 +0200" channel="mtv.lebanon">
-    <title>Emm El Banet</title>
-    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
-  </programme>
-  <programme start="20261225172000 +0200" stop="20261225184500 +0200" channel="mtv.lebanon">
-    <title>Hiba Tawaji - Christmas Around the world</title>
-    <desc>A festive concert featuring Hiba Tawaji performing beloved Christmas songs and traditional hymns from around the world, capturing the magic, joy, and spiritual essence of the Christmas season.</desc>
-  </programme>
-  <programme start="20261225184500 +0200" stop="20261225200000 +0200" channel="mtv.lebanon">
-    <title>Helem Istanbul</title>
-    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
-  </programme>
-  <programme start="20261225200000 +0200" stop="20261225203000 +0200" channel="mtv.lebanon">
-    <title>Prime Time News</title>
-    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
-  </programme>
-  <programme start="20261225203000 +0200" stop="20261225213000 +0200" channel="mtv.lebanon">
-    <title>Ekhir Risele</title>
-    <desc>This is the story of Haig Manjourian. He was born to a Lebanese mother and an Armenian father who held a Syrian nationality. Haig became stateless as a result of his father never transmitting his nationality to his children.
-
-Haig, a talented painter, lived in Zalqa, Lebanon with his parents and three siblings. At 12 years old, Haig&amp;rsquo;s mother sent him to a Mekhitarist Armenian monastery to become a monk after his father&amp;rsquo;s death. He went to Rome using a fake passport, assuming the name of Tony Chehade Iskandar. From 1984to 1989, Haig lived in a monastery in venice and frequently sent letters to his mother. After visiting his family in 1990, he went back to Rome and was never heard from to this day.</desc>
-  </programme>
-  <programme start="20261225213000 +0200" stop="20261225235900 +0200" channel="mtv.lebanon">
-    <title>Kell El Ossa</title>
-    <desc>Kel El Ossa is a dynamic talk show that brings together seven anchors, each specializing in a different field, to deliver diverse perspectives on the latest news and trends. Covering social issues, politics, fashion, sports, and more, the program offers viewers a complete picture of current events.</desc>
-  </programme>
-  <programme start="20261225235900 +0200" stop="20261226073000 +0200" channel="mtv.lebanon">
-    <title>Midnight News</title>
-    <desc>Midnight News</desc>
-  </programme>
   <programme start="20261226073000 +0200" stop="20261226080000 +0200" channel="mtv.lebanon">
     <title>Press Review</title>
     <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
@@ -384,8 +330,62 @@ It&amp;rsquo;s a story about love, cultural clash, generational conflict, and ho
     <title>Prime Time News</title>
     <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
   </programme>
-  <programme start="20261231203000 +0200" stop="20261231213000 +0200" channel="mtv.lebanon">
+  <programme start="20261231203000 +0200" stop="20270101073000 +0200" channel="mtv.lebanon">
     <title>Hek men ayyed</title>
     <desc>A special Christmas evening bringing together Annabella Hilal, Georges Nehme, Marita El Hallani, Gilbert Rahbani, and Rafka Fares for a heartwarming celebration filled with music, laughter, and the magic of Christmas</desc>
+  </programme>
+  <programme start="20270101073000 +0200" stop="20270101080000 +0200" channel="mtv.lebanon">
+    <title>Press Review</title>
+    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+  </programme>
+  <programme start="20270101080000 +0200" stop="20270101083500 +0200" channel="mtv.lebanon">
+    <title>Morning News</title>
+    <desc>Start your day with all the important developments through the morning bulletin</desc>
+  </programme>
+  <programme start="20270101083500 +0200" stop="20270101140000 +0200" channel="mtv.lebanon">
+    <title>ALIVE</title>
+    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+  </programme>
+  <programme start="20270101140000 +0200" stop="20270101150000 +0200" channel="mtv.lebanon">
+    <title>Midday News</title>
+    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+  </programme>
+  <programme start="20270101150000 +0200" stop="20270101161500 +0200" channel="mtv.lebanon">
+    <title>Beirut Al Yawm</title>
+    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+  </programme>
+  <programme start="20270101161500 +0200" stop="20270101164500 +0200" channel="mtv.lebanon">
+    <title>Esmi Malak</title>
+    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
+  </programme>
+  <programme start="20270101164500 +0200" stop="20270101172000 +0200" channel="mtv.lebanon">
+    <title>Emm El Banet</title>
+    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+  </programme>
+  <programme start="20270101172000 +0200" stop="20270101184500 +0200" channel="mtv.lebanon">
+    <title>Hiba Tawaji - Christmas Around the world</title>
+    <desc>A festive concert featuring Hiba Tawaji performing beloved Christmas songs and traditional hymns from around the world, capturing the magic, joy, and spiritual essence of the Christmas season.</desc>
+  </programme>
+  <programme start="20270101184500 +0200" stop="20270101200000 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20270101200000 +0200" stop="20270101203000 +0200" channel="mtv.lebanon">
+    <title>Prime Time News</title>
+    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+  </programme>
+  <programme start="20270101203000 +0200" stop="20270101213000 +0200" channel="mtv.lebanon">
+    <title>Ekhir Risele</title>
+    <desc>This is the story of Haig Manjourian. He was born to a Lebanese mother and an Armenian father who held a Syrian nationality. Haig became stateless as a result of his father never transmitting his nationality to his children.
+
+Haig, a talented painter, lived in Zalqa, Lebanon with his parents and three siblings. At 12 years old, Haig&amp;rsquo;s mother sent him to a Mekhitarist Armenian monastery to become a monk after his father&amp;rsquo;s death. He went to Rome using a fake passport, assuming the name of Tony Chehade Iskandar. From 1984to 1989, Haig lived in a monastery in venice and frequently sent letters to his mother. After visiting his family in 1990, he went back to Rome and was never heard from to this day.</desc>
+  </programme>
+  <programme start="20270101213000 +0200" stop="20270101235900 +0200" channel="mtv.lebanon">
+    <title>Kell El Ossa</title>
+    <desc>Kel El Ossa is a dynamic talk show that brings together seven anchors, each specializing in a different field, to deliver diverse perspectives on the latest news and trends. Covering social issues, politics, fashion, sports, and more, the program offers viewers a complete picture of current events.</desc>
+  </programme>
+  <programme start="20270101235900 +0200" stop="20270102005900 +0200" channel="mtv.lebanon">
+    <title>Midnight News</title>
+    <desc>Midnight News</desc>
   </programme>
 </tv>
