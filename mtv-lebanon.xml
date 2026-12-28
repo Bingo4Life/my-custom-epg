@@ -4,52 +4,6 @@
     <display-name>MTV Lebanon</display-name>
     <display-name>MTV Lebanon HD</display-name>
   </channel>
-  <programme start="20261227073000 +0200" stop="20261227080000 +0200" channel="mtv.lebanon">
-    <title>Press Review</title>
-    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
-  </programme>
-  <programme start="20261227080000 +0200" stop="20261227083500 +0200" channel="mtv.lebanon">
-    <title>Morning News</title>
-    <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20261227083500 +0200" stop="20261227140000 +0200" channel="mtv.lebanon">
-    <title>ALIVE</title>
-    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
-  </programme>
-  <programme start="20261227140000 +0200" stop="20261227150000 +0200" channel="mtv.lebanon">
-    <title>Midday News</title>
-    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
-  </programme>
-  <programme start="20261227150000 +0200" stop="20261227161500 +0200" channel="mtv.lebanon">
-    <title>Beirut Al Yawm</title>
-    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
-  </programme>
-  <programme start="20261227161500 +0200" stop="20261227164500 +0200" channel="mtv.lebanon">
-    <title>Esmi Malak</title>
-    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
-  </programme>
-  <programme start="20261227164500 +0200" stop="20261227184500 +0200" channel="mtv.lebanon">
-    <title>Emm El Banet</title>
-    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
-  </programme>
-  <programme start="20261227184500 +0200" stop="20261227194500 +0200" channel="mtv.lebanon">
-    <title>Helem Istanbul</title>
-    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
-  </programme>
-  <programme start="20261227194500 +0200" stop="20261227203000 +0200" channel="mtv.lebanon">
-    <title>Prime Time News</title>
-    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
-  </programme>
-  <programme start="20261227203000 +0200" stop="20261227235900 +0200" channel="mtv.lebanon">
-    <title>Dancing with the Stars</title>
-    <desc>Dancing with the Stars returns to MTV Lebanon for its highly anticipated fifth season, having kicked off on November 15, 2026. 
-
-As the official Arab adaptation of the BBC's global hit format "Strictly Come Dancing" produced in over 60 territories worldwide the show pairs beloved regional celebrities with professional dancers to compete in spectacular live ballroom and Latin routines for the ultimate trophy.</desc>
-  </programme>
-  <programme start="20261227235900 +0200" stop="20261228073000 +0200" channel="mtv.lebanon">
-    <title>Midnight News</title>
-    <desc>Midnight News</desc>
-  </programme>
   <programme start="20261228073000 +0200" stop="20261228080000 +0200" channel="mtv.lebanon">
     <title>Press Review</title>
     <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
@@ -384,7 +338,53 @@ It&amp;rsquo;s a story about love, cultural clash, generational conflict, and ho
     <title>Decathlon Lebanese Basketball League</title>
     <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
   </programme>
-  <programme start="20270102235900 +0200" stop="20270103005900 +0200" channel="mtv.lebanon">
+  <programme start="20270102235900 +0200" stop="20270103073000 +0200" channel="mtv.lebanon">
+    <title>Midnight News</title>
+    <desc>Midnight News</desc>
+  </programme>
+  <programme start="20270103073000 +0200" stop="20270103080000 +0200" channel="mtv.lebanon">
+    <title>Press Review</title>
+    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+  </programme>
+  <programme start="20270103080000 +0200" stop="20270103083500 +0200" channel="mtv.lebanon">
+    <title>Morning News</title>
+    <desc>Start your day with all the important developments through the morning bulletin</desc>
+  </programme>
+  <programme start="20270103083500 +0200" stop="20270103140000 +0200" channel="mtv.lebanon">
+    <title>ALIVE</title>
+    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+  </programme>
+  <programme start="20270103140000 +0200" stop="20270103150000 +0200" channel="mtv.lebanon">
+    <title>Midday News</title>
+    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+  </programme>
+  <programme start="20270103150000 +0200" stop="20270103161500 +0200" channel="mtv.lebanon">
+    <title>Beirut Al Yawm</title>
+    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+  </programme>
+  <programme start="20270103161500 +0200" stop="20270103164500 +0200" channel="mtv.lebanon">
+    <title>Esmi Malak</title>
+    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
+  </programme>
+  <programme start="20270103164500 +0200" stop="20270103184500 +0200" channel="mtv.lebanon">
+    <title>Emm El Banet</title>
+    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+  </programme>
+  <programme start="20270103184500 +0200" stop="20270103194500 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20270103194500 +0200" stop="20270103203000 +0200" channel="mtv.lebanon">
+    <title>Prime Time News</title>
+    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+  </programme>
+  <programme start="20270103203000 +0200" stop="20270103235900 +0200" channel="mtv.lebanon">
+    <title>Dancing with the Stars</title>
+    <desc>Dancing with the Stars returns to MTV Lebanon for its highly anticipated fifth season, having kicked off on November 15, 2026. 
+
+As the official Arab adaptation of the BBC's global hit format "Strictly Come Dancing" produced in over 60 territories worldwide the show pairs beloved regional celebrities with professional dancers to compete in spectacular live ballroom and Latin routines for the ultimate trophy.</desc>
+  </programme>
+  <programme start="20270103235900 +0200" stop="20270104005900 +0200" channel="mtv.lebanon">
     <title>Midnight News</title>
     <desc>Midnight News</desc>
   </programme>
