@@ -4,62 +4,6 @@
     <display-name>MTV Lebanon</display-name>
     <display-name>MTV Lebanon HD</display-name>
   </channel>
-  <programme start="20261230073000 +0200" stop="20261230080000 +0200" channel="mtv.lebanon">
-    <title>Press Review</title>
-    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
-  </programme>
-  <programme start="20261230080000 +0200" stop="20261230083500 +0200" channel="mtv.lebanon">
-    <title>Morning News</title>
-    <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20261230083500 +0200" stop="20261230140000 +0200" channel="mtv.lebanon">
-    <title>ALIVE</title>
-    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
-  </programme>
-  <programme start="20261230140000 +0200" stop="20261230150000 +0200" channel="mtv.lebanon">
-    <title>Midday News</title>
-    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
-  </programme>
-  <programme start="20261230150000 +0200" stop="20261230161500 +0200" channel="mtv.lebanon">
-    <title>Beirut Al Yawm</title>
-    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
-  </programme>
-  <programme start="20261230161500 +0200" stop="20261230170000 +0200" channel="mtv.lebanon">
-    <title>Tahkik</title>
-    <desc>Weekly show that sheds light on a particular cause in Lebanon or abroad by investigating it from different aspects in search of the truth</desc>
-  </programme>
-  <programme start="20261230170000 +0200" stop="20261230184500 +0200" channel="mtv.lebanon">
-    <title>Emm El Banet</title>
-    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
-  </programme>
-  <programme start="20261230184500 +0200" stop="20261230194500 +0200" channel="mtv.lebanon">
-    <title>Helem Istanbul</title>
-    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
-  </programme>
-  <programme start="20261230194500 +0200" stop="20261230203000 +0200" channel="mtv.lebanon">
-    <title>Prime Time News</title>
-    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
-  </programme>
-  <programme start="20261230203000 +0200" stop="20261230213000 +0200" channel="mtv.lebanon">
-    <title>One Love</title>
-    <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values. 
-
-Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university. 
-
-Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals. 
-
-As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds. 
-
-It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
-  </programme>
-  <programme start="20261230213000 +0200" stop="20261230235900 +0200" channel="mtv.lebanon">
-    <title>Decathlon Lebanese Basketball League</title>
-    <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
-  </programme>
-  <programme start="20261230235900 +0200" stop="20261231073000 +0200" channel="mtv.lebanon">
-    <title>Midnight News</title>
-    <desc>Midnight News</desc>
-  </programme>
   <programme start="20261231073000 +0200" stop="20261231080000 +0200" channel="mtv.lebanon">
     <title>Press Review</title>
     <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
@@ -96,13 +40,9 @@ It&amp;rsquo;s a story about love, cultural clash, generational conflict, and ho
     <title>Press Review</title>
     <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
   </programme>
-  <programme start="20270101080000 +0200" stop="20270101083500 +0200" channel="mtv.lebanon">
+  <programme start="20270101080000 +0200" stop="20270101140000 +0200" channel="mtv.lebanon">
     <title>Morning News</title>
     <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20270101083500 +0200" stop="20270101140000 +0200" channel="mtv.lebanon">
-    <title>ALIVE</title>
-    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
   </programme>
   <programme start="20270101140000 +0200" stop="20270101150000 +0200" channel="mtv.lebanon">
     <title>Midday News</title>
@@ -366,7 +306,63 @@ It&amp;rsquo;s a story about love, cultural clash, generational conflict, and ho
     <title>Helem Istanbul</title>
     <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
   </programme>
-  <programme start="20270105235900 +0200" stop="20270106005900 +0200" channel="mtv.lebanon">
+  <programme start="20270105235900 +0200" stop="20270106073000 +0200" channel="mtv.lebanon">
+    <title>Midnight News</title>
+    <desc>Midnight News</desc>
+  </programme>
+  <programme start="20270106073000 +0200" stop="20270106080000 +0200" channel="mtv.lebanon">
+    <title>Press Review</title>
+    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+  </programme>
+  <programme start="20270106080000 +0200" stop="20270106083500 +0200" channel="mtv.lebanon">
+    <title>Morning News</title>
+    <desc>Start your day with all the important developments through the morning bulletin</desc>
+  </programme>
+  <programme start="20270106083500 +0200" stop="20270106140000 +0200" channel="mtv.lebanon">
+    <title>ALIVE</title>
+    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+  </programme>
+  <programme start="20270106140000 +0200" stop="20270106150000 +0200" channel="mtv.lebanon">
+    <title>Midday News</title>
+    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+  </programme>
+  <programme start="20270106150000 +0200" stop="20270106161500 +0200" channel="mtv.lebanon">
+    <title>Beirut Al Yawm</title>
+    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+  </programme>
+  <programme start="20270106161500 +0200" stop="20270106170000 +0200" channel="mtv.lebanon">
+    <title>Tahkik</title>
+    <desc>Weekly show that sheds light on a particular cause in Lebanon or abroad by investigating it from different aspects in search of the truth</desc>
+  </programme>
+  <programme start="20270106170000 +0200" stop="20270106184500 +0200" channel="mtv.lebanon">
+    <title>Emm El Banet</title>
+    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+  </programme>
+  <programme start="20270106184500 +0200" stop="20270106194500 +0200" channel="mtv.lebanon">
+    <title>Helem Istanbul</title>
+    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+  </programme>
+  <programme start="20270106194500 +0200" stop="20270106203000 +0200" channel="mtv.lebanon">
+    <title>Prime Time News</title>
+    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+  </programme>
+  <programme start="20270106203000 +0200" stop="20270106213000 +0200" channel="mtv.lebanon">
+    <title>One Love</title>
+    <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values. 
+
+Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university. 
+
+Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals. 
+
+As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds. 
+
+It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
+  </programme>
+  <programme start="20270106213000 +0200" stop="20270106235900 +0200" channel="mtv.lebanon">
+    <title>Decathlon Lebanese Basketball League</title>
+    <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
+  </programme>
+  <programme start="20270106235900 +0200" stop="20270107005900 +0200" channel="mtv.lebanon">
     <title>Midnight News</title>
     <desc>Midnight News</desc>
   </programme>
