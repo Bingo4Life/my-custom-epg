@@ -1,369 +1,950 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="My Custom MTV Lebanon EPG">
-  <channel id="mtv.lebanon">
-    <display-name>MTV Lebanon</display-name>
-    <display-name>MTV Lebanon HD</display-name>
-  </channel>
-  <programme start="20270101073000 +0200" stop="20270101080000 +0200" channel="mtv.lebanon">
-    <title>Press Review</title>
-    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
-  </programme>
-  <programme start="20270101080000 +0200" stop="20270101140000 +0200" channel="mtv.lebanon">
-    <title>Morning News</title>
-    <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20270101140000 +0200" stop="20270101150000 +0200" channel="mtv.lebanon">
-    <title>Midday News</title>
-    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
-  </programme>
-  <programme start="20270101150000 +0200" stop="20270101161500 +0200" channel="mtv.lebanon">
-    <title>Beirut Al Yawm</title>
-    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
-  </programme>
-  <programme start="20270101161500 +0200" stop="20270101164500 +0200" channel="mtv.lebanon">
-    <title>Esmi Malak</title>
-    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
-  </programme>
-  <programme start="20270101164500 +0200" stop="20270101184500 +0200" channel="mtv.lebanon">
-    <title>Emm El Banet</title>
-    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
-  </programme>
-  <programme start="20270101184500 +0200" stop="20270101200000 +0200" channel="mtv.lebanon">
-    <title>Helem Istanbul</title>
-    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
-  </programme>
-  <programme start="20270101200000 +0200" stop="20270101213000 +0200" channel="mtv.lebanon">
-    <title>Prime Time News</title>
-    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
-  </programme>
-  <programme start="20270101213000 +0200" stop="20270101235900 +0200" channel="mtv.lebanon">
-    <title>Kell El Ossa</title>
-    <desc>Kel El Ossa is a dynamic talk show that brings together seven anchors, each specializing in a different field, to deliver diverse perspectives on the latest news and trends. Covering social issues, politics, fashion, sports, and more, the program offers viewers a complete picture of current events.</desc>
-  </programme>
-  <programme start="20270101235900 +0200" stop="20270102073000 +0200" channel="mtv.lebanon">
-    <title>Midnight News</title>
-    <desc>Midnight News</desc>
-  </programme>
-  <programme start="20270102073000 +0200" stop="20270102080000 +0200" channel="mtv.lebanon">
-    <title>Press Review</title>
-    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
-  </programme>
-  <programme start="20270102080000 +0200" stop="20270102083500 +0200" channel="mtv.lebanon">
-    <title>Morning News</title>
-    <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20270102083500 +0200" stop="20270102140000 +0200" channel="mtv.lebanon">
-    <title>ALIVE</title>
-    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
-  </programme>
-  <programme start="20270102140000 +0200" stop="20270102150000 +0200" channel="mtv.lebanon">
-    <title>Midday News</title>
-    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
-  </programme>
-  <programme start="20270102150000 +0200" stop="20270102161500 +0200" channel="mtv.lebanon">
-    <title>Beirut Al Yawm</title>
-    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
-  </programme>
-  <programme start="20270102161500 +0200" stop="20270102164500 +0200" channel="mtv.lebanon">
-    <title>Esmi Malak</title>
-    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
-  </programme>
-  <programme start="20270102164500 +0200" stop="20270102200000 +0200" channel="mtv.lebanon">
-    <title>Kell El Ossa</title>
-    <desc>Kel El Ossa is a dynamic talk show that brings together seven anchors, each specializing in a different field, to deliver diverse perspectives on the latest news and trends. Covering social issues, politics, fashion, sports, and more, the program offers viewers a complete picture of current events.</desc>
-  </programme>
-  <programme start="20270102200000 +0200" stop="20270102204000 +0200" channel="mtv.lebanon">
-    <title>Prime Time News</title>
-    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
-  </programme>
-  <programme start="20270102204000 +0200" stop="20270102213000 +0200" channel="mtv.lebanon">
-    <title>One Love</title>
-    <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values. 
+ <channel id="mtv.lebanon">
+   <display-name>MTV Lebanon</display-name>
+   <display-name>MTV Lebanon HD</display-name>
+ </channel>
+ <programme start="20270101073000 +0200" stop="20270101080000 +0200" channel="mtv.lebanon">
+   <title>Press Review</title>
+   <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+ </programme>
+ <programme start="20270101080000 +0200" stop="20270101140000 +0200" channel="mtv.lebanon">
+   <title>Morning News</title>
+   <desc>Start your day with all the important developments through the morning bulletin</desc>
+ </programme>
+ <programme start="20270101140000 +0200" stop="20270101150000 +0200" channel="mtv.lebanon">
+   <title>Midday News</title>
+   <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+ </programme>
+ <programme start="20270101150000 +0200" stop="20270101161500 +0200" channel="mtv.lebanon">
+   <title>Beirut Al Yawm</title>
+   <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+ </programme>
+ <programme start="20270101161500 +0200" stop="20270101164500 +0200" channel="mtv.lebanon">
+   <title>Esmi Malak</title>
+   <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
+ </programme>
+ <programme start="20270101164500 +0200" stop="20270101184500 +0200" channel="mtv.lebanon">
+   <title>Emm El Banet</title>
+   <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+ </programme>
+ <programme start="20270101184500 +0200" stop="20270101200000 +0200" channel="mtv.lebanon">
+   <title>Helem Istanbul</title>
+   <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+ </programme>
+ <programme start="20270101200000 +0200" stop="20270101213000 +0200" channel="mtv.lebanon">
+   <title>Prime Time News</title>
+   <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+ </programme>
+ <programme start="20270101213000 +0200" stop="20270101235900 +0200" channel="mtv.lebanon">
+   <title>Kell El Ossa</title>
+   <desc>Kel El Ossa is a dynamic talk show that brings together seven anchors, each specializing in a different field, to deliver diverse perspectives on the latest news and trends. Covering social issues, politics, fashion, sports, and more, the program offers viewers a complete picture of current events.</desc>
+ </programme>
+ <programme start="20270101235900 +0200" stop="20270102073000 +0200" channel="mtv.lebanon">
+   <title>Midnight News</title>
+   <desc>Midnight News</desc>
+ </programme>
+ <programme start="20270102073000 +0200" stop="20270102080000 +0200" channel="mtv.lebanon">
+   <title>Press Review</title>
+   <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+ </programme>
+ <programme start="20270102080000 +0200" stop="20270102083500 +0200" channel="mtv.lebanon">
+   <title>Morning News</title>
+   <desc>Start your day with all the important developments through the morning bulletin</desc>
+ </programme>
+ <programme start="20270102083500 +0200" stop="20270102140000 +0200" channel="mtv.lebanon">
+   <title>ALIVE</title>
+   <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+ </programme>
+ <programme start="20270102140000 +0200" stop="20270102150000 +0200" channel="mtv.lebanon">
+   <title>Midday News</title>
+   <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+ </programme>
+ <programme start="20270102150000 +0200" stop="20270102161500 +0200" channel="mtv.lebanon">
+   <title>Beirut Al Yawm</title>
+   <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+ </programme>
+ <programme start="20270102161500 +0200" stop="20270102164500 +0200" channel="mtv.lebanon">
+   <title>Esmi Malak</title>
+   <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
+ </programme>
+ <programme start="20270102164500 +0200" stop="20270102200000 +0200" channel="mtv.lebanon">
+   <title>Kell El Ossa</title>
+   <desc>Kel El Ossa is a dynamic talk show that brings together seven anchors, each specializing in a different field, to deliver diverse perspectives on the latest news and trends. Covering social issues, politics, fashion, sports, and more, the program offers viewers a complete picture of current events.</desc>
+ </programme>
+ <programme start="20270102200000 +0200" stop="20270102204000 +0200" channel="mtv.lebanon">
+   <title>Prime Time News</title>
+   <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+ </programme>
+ <programme start="20270102204000 +0200" stop="20270102213000 +0200" channel="mtv.lebanon">
+   <title>One Love</title>
+   <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values.
 
-Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university. 
+Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university.
 
-Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals. 
+Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals.
 
-As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds. 
+As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds.
 
 It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
-  </programme>
-  <programme start="20270102213000 +0200" stop="20270102235900 +0200" channel="mtv.lebanon">
-    <title>Decathlon Lebanese Basketball League</title>
-    <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
-  </programme>
-  <programme start="20270102235900 +0200" stop="20270103073000 +0200" channel="mtv.lebanon">
-    <title>Midnight News</title>
-    <desc>Midnight News</desc>
-  </programme>
-  <programme start="20270103073000 +0200" stop="20270103080000 +0200" channel="mtv.lebanon">
-    <title>Press Review</title>
-    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
-  </programme>
-  <programme start="20270103080000 +0200" stop="20270103083500 +0200" channel="mtv.lebanon">
-    <title>Morning News</title>
-    <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20270103083500 +0200" stop="20270103140000 +0200" channel="mtv.lebanon">
-    <title>ALIVE</title>
-    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
-  </programme>
-  <programme start="20270103140000 +0200" stop="20270103150000 +0200" channel="mtv.lebanon">
-    <title>Midday News</title>
-    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
-  </programme>
-  <programme start="20270103150000 +0200" stop="20270103161500 +0200" channel="mtv.lebanon">
-    <title>Beirut Al Yawm</title>
-    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
-  </programme>
-  <programme start="20270103161500 +0200" stop="20270103164500 +0200" channel="mtv.lebanon">
-    <title>Esmi Malak</title>
-    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
-  </programme>
-  <programme start="20270103164500 +0200" stop="20270103184500 +0200" channel="mtv.lebanon">
-    <title>Decathlon Lebanese Basketball League</title>
-    <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
-  </programme>
-  <programme start="20270103184500 +0200" stop="20270103194500 +0200" channel="mtv.lebanon">
-    <title>Helem Istanbul</title>
-    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
-  </programme>
-  <programme start="20270103194500 +0200" stop="20270103203000 +0200" channel="mtv.lebanon">
-    <title>Prime Time News</title>
-    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
-  </programme>
-  <programme start="20270103203000 +0200" stop="20270103235900 +0200" channel="mtv.lebanon">
-    <title>Dancing with the Stars</title>
-    <desc>Dancing with the Stars returns to MTV Lebanon for its highly anticipated fifth season, having kicked off on November 15, 2026. 
+ </programme>
+ <programme start="20270102213000 +0200" stop="20270102235900 +0200" channel="mtv.lebanon">
+   <title>Decathlon Lebanese Basketball League</title>
+   <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
+ </programme>
+ <programme start="20270102235900 +0200" stop="20270103073000 +0200" channel="mtv.lebanon">
+   <title>Midnight News</title>
+   <desc>Midnight News</desc>
+ </programme>
+ <programme start="20270103073000 +0200" stop="20270103080000 +0200" channel="mtv.lebanon">
+   <title>Press Review</title>
+   <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+ </programme>
+ <programme start="20270103080000 +0200" stop="20270103083500 +0200" channel="mtv.lebanon">
+   <title>Morning News</title>
+   <desc>Start your day with all the important developments through the morning bulletin</desc>
+ </programme>
+ <programme start="20270103083500 +0200" stop="20270103140000 +0200" channel="mtv.lebanon">
+   <title>ALIVE</title>
+   <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+ </programme>
+ <programme start="20270103140000 +0200" stop="20270103150000 +0200" channel="mtv.lebanon">
+   <title>Midday News</title>
+   <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+ </programme>
+ <programme start="20270103150000 +0200" stop="20270103161500 +0200" channel="mtv.lebanon">
+   <title>Beirut Al Yawm</title>
+   <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+ </programme>
+ <programme start="20270103161500 +0200" stop="20270103164500 +0200" channel="mtv.lebanon">
+   <title>Esmi Malak</title>
+   <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
+ </programme>
+ <programme start="20270103164500 +0200" stop="20270103184500 +0200" channel="mtv.lebanon">
+   <title>Decathlon Lebanese Basketball League</title>
+   <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
+ </programme>
+ <programme start="20270103184500 +0200" stop="20270103194500 +0200" channel="mtv.lebanon">
+   <title>Helem Istanbul</title>
+   <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+ </programme>
+ <programme start="20270103194500 +0200" stop="20270103203000 +0200" channel="mtv.lebanon">
+   <title>Prime Time News</title>
+   <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+ </programme>
+ <programme start="20270103203000 +0200" stop="20270103235900 +0200" channel="mtv.lebanon">
+   <title>Dancing with the Stars</title>
+   <desc>Dancing with the Stars returns to MTV Lebanon for its highly anticipated fifth season, having kicked off on November 15, 2026.
 
 As the official Arab adaptation of the BBC's global hit format "Strictly Come Dancing" produced in over 60 territories worldwide the show pairs beloved regional celebrities with professional dancers to compete in spectacular live ballroom and Latin routines for the ultimate trophy.</desc>
-  </programme>
-  <programme start="20270103235900 +0200" stop="20270104073000 +0200" channel="mtv.lebanon">
-    <title>Midnight News</title>
-    <desc>Midnight News</desc>
-  </programme>
-  <programme start="20270104073000 +0200" stop="20270104080000 +0200" channel="mtv.lebanon">
-    <title>Press Review</title>
-    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
-  </programme>
-  <programme start="20270104080000 +0200" stop="20270104083500 +0200" channel="mtv.lebanon">
-    <title>Morning News</title>
-    <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20270104083500 +0200" stop="20270104140000 +0200" channel="mtv.lebanon">
-    <title>ALIVE</title>
-    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
-  </programme>
-  <programme start="20270104140000 +0200" stop="20270104150000 +0200" channel="mtv.lebanon">
-    <title>Midday News</title>
-    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
-  </programme>
-  <programme start="20270104150000 +0200" stop="20270104161500 +0200" channel="mtv.lebanon">
-    <title>Beirut Al Yawm</title>
-    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
-  </programme>
-  <programme start="20270104161500 +0200" stop="20270104170000 +0200" channel="mtv.lebanon">
-    <title>Malaf El Yawm</title>
-    <desc>Ghada Eid, takes a closer look at today&amp;rsquo;s key issues, offering fresh perspectives on matters that affect everyone.</desc>
-  </programme>
-  <programme start="20270104170000 +0200" stop="20270104184500 +0200" channel="mtv.lebanon">
-    <title>Emm El Banet</title>
-    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
-  </programme>
-  <programme start="20270104184500 +0200" stop="20270104194500 +0200" channel="mtv.lebanon">
-    <title>Helem Istanbul</title>
-    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
-  </programme>
-  <programme start="20270104194500 +0200" stop="20270104203000 +0200" channel="mtv.lebanon">
-    <title>Prime Time News</title>
-    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
-  </programme>
-  <programme start="20270104203000 +0200" stop="20270104213000 +0200" channel="mtv.lebanon">
-    <title>One Love</title>
-    <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values. 
+ </programme>
+ <programme start="20270103235900 +0200" stop="20270104073000 +0200" channel="mtv.lebanon">
+   <title>Midnight News</title>
+   <desc>Midnight News</desc>
+ </programme>
+ <programme start="20270104073000 +0200" stop="20270104080000 +0200" channel="mtv.lebanon">
+   <title>Press Review</title>
+   <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+ </programme>
+ <programme start="20270104080000 +0200" stop="20270104083500 +0200" channel="mtv.lebanon">
+   <title>Morning News</title>
+   <desc>Start your day with all the important developments through the morning bulletin</desc>
+ </programme>
+ <programme start="20270104083500 +0200" stop="20270104140000 +0200" channel="mtv.lebanon">
+   <title>ALIVE</title>
+   <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+ </programme>
+ <programme start="20270104140000 +0200" stop="20270104150000 +0200" channel="mtv.lebanon">
+   <title>Midday News</title>
+   <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+ </programme>
+ <programme start="20270104150000 +0200" stop="20270104161500 +0200" channel="mtv.lebanon">
+   <title>Beirut Al Yawm</title>
+   <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+ </programme>
+ <programme start="20270104161500 +0200" stop="20270104170000 +0200" channel="mtv.lebanon">
+   <title>Malaf El Yawm</title>
+   <desc>Ghada Eid, takes a closer look at today&amp;rsquo;s key issues, offering fresh perspectives on matters that affect everyone.</desc>
+ </programme>
+ <programme start="20270104170000 +0200" stop="20270104184500 +0200" channel="mtv.lebanon">
+   <title>Emm El Banet</title>
+   <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+ </programme>
+ <programme start="20270104184500 +0200" stop="20270104194500 +0200" channel="mtv.lebanon">
+   <title>Helem Istanbul</title>
+   <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+ </programme>
+ <programme start="20270104194500 +0200" stop="20270104203000 +0200" channel="mtv.lebanon">
+   <title>Prime Time News</title>
+   <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+ </programme>
+ <programme start="20270104203000 +0200" stop="20270104213000 +0200" channel="mtv.lebanon">
+   <title>One Love</title>
+   <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values.
 
-Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university. 
+Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university.
 
-Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals. 
+Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals.
 
-As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds. 
+As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds.
 
 It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
-  </programme>
-  <programme start="20270104213000 +0200" stop="20270104230000 +0200" channel="mtv.lebanon">
-    <title>Ekhir Risele</title>
-    <desc>This is the story of Haig Manjourian. He was born to a Lebanese mother and an Armenian father who held a Syrian nationality. Haig became stateless as a result of his father never transmitting his nationality to his children.
+ </programme>
+ <programme start="20270104213000 +0200" stop="20270104230000 +0200" channel="mtv.lebanon">
+   <title>Ekhir Risele</title>
+   <desc>This is the story of Haig Manjourian. He was born to a Lebanese mother and an Armenian father who held a Syrian nationality. Haig became stateless as a result of his father never transmitting his nationality to his children.
 
 Haig, a talented painter, lived in Zalqa, Lebanon with his parents and three siblings. At 12 years old, Haig&amp;rsquo;s mother sent him to a Mekhitarist Armenian monastery to become a monk after his father&amp;rsquo;s death. He went to Rome using a fake passport, assuming the name of Tony Chehade Iskandar. From 1984to 1989, Haig lived in a monastery in venice and frequently sent letters to his mother. After visiting his family in 1990, he went back to Rome and was never heard from to this day.</desc>
-  </programme>
-  <programme start="20270104230000 +0200" stop="20270104234500 +0200" channel="mtv.lebanon">
-    <title>Helem Istanbul</title>
-    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
-  </programme>
-  <programme start="20270104234500 +0200" stop="20270104235900 +0200" channel="mtv.lebanon">
-    <title>MotorShow</title>
-    <desc>“MotorShow” is the First and Leading Motoring TV show
+ </programme>
+ <programme start="20270104230000 +0200" stop="20270104234500 +0200" channel="mtv.lebanon">
+   <title>Helem Istanbul</title>
+   <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+ </programme>
+ <programme start="20270104234500 +0200" stop="20270104235900 +0200" channel="mtv.lebanon">
+   <title>MotorShow</title>
+   <desc>â€œMotorShowâ€ is the First and Leading Motoring TV show
 in the Middle East since 1992, hosted and produced by Automotive Engineer Nadim Mehanna, MotorShow features:
 Credible Test drives of all new cars and supercars
 Coverage of all international Motor Shows around the world.
 Special edits on road safety and educational tips for better driving.
 Comparison matches between cars from the same categories.
 Special aeronautical section on both, commercial and military planes.</desc>
-  </programme>
-  <programme start="20270104235900 +0200" stop="20270105073000 +0200" channel="mtv.lebanon">
-    <title>Midnight News</title>
-    <desc>Midnight News</desc>
-  </programme>
-  <programme start="20270105073000 +0200" stop="20270105080000 +0200" channel="mtv.lebanon">
-    <title>Press Review</title>
-    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
-  </programme>
-  <programme start="20270105080000 +0200" stop="20270105083500 +0200" channel="mtv.lebanon">
-    <title>Morning News</title>
-    <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20270105083500 +0200" stop="20270105141500 +0200" channel="mtv.lebanon">
-    <title>ALIVE</title>
-    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
-  </programme>
-  <programme start="20270105141500 +0200" stop="20270105150000 +0200" channel="mtv.lebanon">
-    <title>Midday News</title>
-    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
-  </programme>
-  <programme start="20270105150000 +0200" stop="20270105161500 +0200" channel="mtv.lebanon">
-    <title>Beirut Al Yawm</title>
-    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
-  </programme>
-  <programme start="20270105161500 +0200" stop="20270105164500 +0200" channel="mtv.lebanon">
-    <title>Esmi Malak</title>
-    <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
-  </programme>
-  <programme start="20270105164500 +0200" stop="20270105184500 +0200" channel="mtv.lebanon">
-    <title>Emm El Banet</title>
-    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
-  </programme>
-  <programme start="20270105184500 +0200" stop="20270105200000 +0200" channel="mtv.lebanon">
-    <title>Helem Istanbul</title>
-    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
-  </programme>
-  <programme start="20270105200000 +0200" stop="20270105203000 +0200" channel="mtv.lebanon">
-    <title>Prime Time News</title>
-    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
-  </programme>
-  <programme start="20270105203000 +0200" stop="20270105220000 +0200" channel="mtv.lebanon">
-    <title>One Love</title>
-    <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values. 
+ </programme>
+ <programme start="20270104235900 +0200" stop="20270105073000 +0200" channel="mtv.lebanon">
+   <title>Midnight News</title>
+   <desc>Midnight News</desc>
+ </programme>
+ <programme start="20270105073000 +0200" stop="20270105080000 +0200" channel="mtv.lebanon">
+   <title>Press Review</title>
+   <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+ </programme>
+ <programme start="20270105080000 +0200" stop="20270105083500 +0200" channel="mtv.lebanon">
+   <title>Morning News</title>
+   <desc>Start your day with all the important developments through the morning bulletin</desc>
+ </programme>
+ <programme start="20270105083500 +0200" stop="20270105141500 +0200" channel="mtv.lebanon">
+   <title>ALIVE</title>
+   <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+ </programme>
+ <programme start="20270105141500 +0200" stop="20270105150000 +0200" channel="mtv.lebanon">
+   <title>Midday News</title>
+   <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+ </programme>
+ <programme start="20270105150000 +0200" stop="20270105161500 +0200" channel="mtv.lebanon">
+   <title>Beirut Al Yawm</title>
+   <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+ </programme>
+ <programme start="20270105161500 +0200" stop="20270105164500 +0200" channel="mtv.lebanon">
+   <title>Esmi Malak</title>
+   <desc>A story of a mother who was born in Gaziantep. She is a divorced woman with three children who falls in love with a man named Khalil.</desc>
+ </programme>
+ <programme start="20270105164500 +0200" stop="20270105184500 +0200" channel="mtv.lebanon">
+   <title>Emm El Banet</title>
+   <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+ </programme>
+ <programme start="20270105184500 +0200" stop="20270105200000 +0200" channel="mtv.lebanon">
+   <title>Helem Istanbul</title>
+   <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+ </programme>
+ <programme start="20270105200000 +0200" stop="20270105203000 +0200" channel="mtv.lebanon">
+   <title>Prime Time News</title>
+   <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+ </programme>
+ <programme start="20270105203000 +0200" stop="20270105220000 +0200" channel="mtv.lebanon">
+   <title>One Love</title>
+   <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values.
 
-Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university. 
+Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university.
 
-Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals. 
+Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals.
 
-As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds. 
-
-It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
-  </programme>
-  <programme start="20270105220000 +0200" stop="20270105222000 +0200" channel="mtv.lebanon">
-    <title>Shi 3a MTV</title>
-    <desc>Social comedy content that sheds light on life in Lebanon through a realistic, relatable approach, reflecting the daily challenges faced by society. It is presented in a comedic style that blends entertainment with meaningful messages, utilizing short, humorous sketches.</desc>
-  </programme>
-  <programme start="20270105222000 +0200" stop="20270105231500 +0200" channel="mtv.lebanon">
-    <title>Hakeh Sadek</title>
-    <desc>Honest talk with Dima It is a political analytical program of 30 minutes, during which it reviews the 3 most important events that occurred during the week. The media convergence, Dima Sadiq, the events in a scientific critical way, and the broad headlines are analyzed with a clear position on the ruling system.</desc>
-  </programme>
-  <programme start="20270105231500 +0200" stop="20270105235900 +0200" channel="mtv.lebanon">
-    <title>Helem Istanbul</title>
-    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
-  </programme>
-  <programme start="20270105235900 +0200" stop="20270106073000 +0200" channel="mtv.lebanon">
-    <title>Midnight News</title>
-    <desc>Midnight News</desc>
-  </programme>
-  <programme start="20270106073000 +0200" stop="20270106080000 +0200" channel="mtv.lebanon">
-    <title>Press Review</title>
-    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
-  </programme>
-  <programme start="20270106080000 +0200" stop="20270106083500 +0200" channel="mtv.lebanon">
-    <title>Morning News</title>
-    <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20270106083500 +0200" stop="20270106140000 +0200" channel="mtv.lebanon">
-    <title>ALIVE</title>
-    <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
-  </programme>
-  <programme start="20270106140000 +0200" stop="20270106150000 +0200" channel="mtv.lebanon">
-    <title>Midday News</title>
-    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
-  </programme>
-  <programme start="20270106150000 +0200" stop="20270106161500 +0200" channel="mtv.lebanon">
-    <title>Beirut Al Yawm</title>
-    <desc>Daily political roundup with guests that give you the hour's latest news</desc>
-  </programme>
-  <programme start="20270106161500 +0200" stop="20270106170000 +0200" channel="mtv.lebanon">
-    <title>Tahkik</title>
-    <desc>Weekly show that sheds light on a particular cause in Lebanon or abroad by investigating it from different aspects in search of the truth</desc>
-  </programme>
-  <programme start="20270106170000 +0200" stop="20270106184500 +0200" channel="mtv.lebanon">
-    <title>Emm El Banet</title>
-    <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
-  </programme>
-  <programme start="20270106184500 +0200" stop="20270106194500 +0200" channel="mtv.lebanon">
-    <title>Helem Istanbul</title>
-    <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
-  </programme>
-  <programme start="20270106194500 +0200" stop="20270106203000 +0200" channel="mtv.lebanon">
-    <title>Prime Time News</title>
-    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
-  </programme>
-  <programme start="20270106203000 +0200" stop="20270106213000 +0200" channel="mtv.lebanon">
-    <title>One Love</title>
-    <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values. 
-
-Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university. 
-
-Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals. 
-
-As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds. 
+As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds.
 
 It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
-  </programme>
-  <programme start="20270106213000 +0200" stop="20270106235900 +0200" channel="mtv.lebanon">
-    <title>Decathlon Lebanese Basketball League</title>
-    <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
-  </programme>
-  <programme start="20270106235900 +0200" stop="20270107073000 +0200" channel="mtv.lebanon">
-    <title>Midnight News</title>
-    <desc>Midnight News</desc>
-  </programme>
-  <programme start="20270107073000 +0200" stop="20270107080000 +0200" channel="mtv.lebanon">
-    <title>Press Review</title>
-    <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
-  </programme>
-  <programme start="20270107080000 +0200" stop="20270107093500 +0200" channel="mtv.lebanon">
-    <title>Morning News</title>
-    <desc>Start your day with all the important developments through the morning bulletin</desc>
-  </programme>
-  <programme start="20270107093500 +0200" stop="20270107140000 +0200" channel="mtv.lebanon">
-    <title>Enta w Hazzak</title>
-    <desc>Prizes and cash are up on Enta w hazzak.</desc>
-  </programme>
-  <programme start="20270107140000 +0200" stop="20270107150000 +0200" channel="mtv.lebanon">
-    <title>Midday News</title>
-    <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
-  </programme>
-  <programme start="20270107150000 +0200" stop="20270107194500 +0200" channel="mtv.lebanon">
-    <title>Enta w Hazzak</title>
-    <desc>Prizes and cash are up on Enta w hazzak.</desc>
-  </programme>
-  <programme start="20270107194500 +0200" stop="20270107203000 +0200" channel="mtv.lebanon">
-    <title>Prime Time News</title>
-    <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
-  </programme>
-  <programme start="20270107203000 +0200" stop="20270107231500 +0200" channel="mtv.lebanon">
-    <title>Michel Hayek</title>
-    <desc>Michel Hayek's predictions for the new years at local, international, economic, political and social levels</desc>
-  </programme>
-  <programme start="20270107231500 +0200" stop="20270108001500 +0200" channel="mtv.lebanon">
-    <title>Enta w Hazzak</title>
-    <desc>Prizes and cash are up on Enta w hazzak.</desc>
-  </programme>
+ </programme>
+ <programme start="20270105220000 +0200" stop="20270105222000 +0200" channel="mtv.lebanon">
+   <title>Shi 3a MTV</title>
+   <desc>Social comedy content that sheds light on life in Lebanon through a realistic, relatable approach, reflecting the daily challenges faced by society. It is presented in a comedic style that blends entertainment with meaningful messages, utilizing short, humorous sketches.</desc>
+ </programme>
+ <programme start="20270105222000 +0200" stop="20270105231500 +0200" channel="mtv.lebanon">
+   <title>Hakeh Sadek</title>
+   <desc>Honest talk with Dima It is a political analytical program of 30 minutes, during which it reviews the 3 most important events that occurred during the week. The media convergence, Dima Sadiq, the events in a scientific critical way, and the broad headlines are analyzed with a clear position on the ruling system.</desc>
+ </programme>
+ <programme start="20270105231500 +0200" stop="20270105235900 +0200" channel="mtv.lebanon">
+   <title>Helem Istanbul</title>
+   <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+ </programme>
+ <programme start="20270105235900 +0200" stop="20270106073000 +0200" channel="mtv.lebanon">
+   <title>Midnight News</title>
+   <desc>Midnight News</desc>
+ </programme>
+ <programme start="20270106073000 +0200" stop="20270106080000 +0200" channel="mtv.lebanon">
+   <title>Press Review</title>
+   <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+ </programme>
+ <programme start="20270106080000 +0200" stop="20270106083500 +0200" channel="mtv.lebanon">
+   <title>Morning News</title>
+   <desc>Start your day with all the important developments through the morning bulletin</desc>
+ </programme>
+ <programme start="20270106083500 +0200" stop="20270106140000 +0200" channel="mtv.lebanon">
+   <title>ALIVE</title>
+   <desc>A vibrant morning format with dynamic segments, guests, and daily inspiration.</desc>
+ </programme>
+ <programme start="20270106140000 +0200" stop="20270106150000 +0200" channel="mtv.lebanon">
+   <title>Midday News</title>
+   <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+ </programme>
+ <programme start="20270106150000 +0200" stop="20270106161500 +0200" channel="mtv.lebanon">
+   <title>Beirut Al Yawm</title>
+   <desc>Daily political roundup with guests that give you the hour's latest news</desc>
+ </programme>
+ <programme start="20270106161500 +0200" stop="20270106170000 +0200" channel="mtv.lebanon">
+   <title>Tahkik</title>
+   <desc>Weekly show that sheds light on a particular cause in Lebanon or abroad by investigating it from different aspects in search of the truth</desc>
+ </programme>
+ <programme start="20270106170000 +0200" stop="20270106184500 +0200" channel="mtv.lebanon">
+   <title>Emm El Banet</title>
+   <desc>The grumpy widow Farah, mother of three girls, agrees to sell pastries in a Christmas market where she meets the young and handsome Michael. An encounter that is bound to bring back the Christmas spirit she lost, when her ex-husband died on the night of Christmas.</desc>
+ </programme>
+ <programme start="20270106184500 +0200" stop="20270106194500 +0200" channel="mtv.lebanon">
+   <title>Helem Istanbul</title>
+   <desc>Istanbul Dream is a Turkish drama series that follows a group of young friends in a working-class neighborhood of Istanbul as they pursue their dreams and navigate everyday challenges. As their ambitions collide with harsh realities, family</desc>
+ </programme>
+ <programme start="20270106194500 +0200" stop="20270106203000 +0200" channel="mtv.lebanon">
+   <title>Prime Time News</title>
+   <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+ </programme>
+ <programme start="20270106203000 +0200" stop="20270106213000 +0200" channel="mtv.lebanon">
+   <title>One Love</title>
+   <desc>&amp;ldquo;Sharab El Toot (One Love)&amp;rdquo; is a Turkish-drama series about a modern, idealistic woman named Sherine who raises her two daughters according to her own beliefs and values.
+
+Her younger daughter Bessan is still in high school, while her older daughter Rolla studies dentistry at university.
+
+Sherine faces a major conflict when Rolla marries a man named Fatih from a devout, conservative family&amp;mdash;one whose values clash strongly with Sherine&amp;rsquo;s own ideals.
+
+As the two families attempt to coexist, tensions escalate. Differences in beliefs, expectations, and traditions create ongoing drama. Secrets, power struggles, and emotional turmoil begin to unravel, testing loyalties, love, and the strength of family bonds.
+
+It&amp;rsquo;s a story about love, cultural clash, generational conflict, and how far one will go to protect one&amp;rsquo;s family and principles.</desc>
+ </programme>
+ <programme start="20270106213000 +0200" stop="20270106235900 +0200" channel="mtv.lebanon">
+   <title>Decathlon Lebanese Basketball League</title>
+   <desc>The Decathlon Lebanese Basketball League is the official Men&amp;rsquo;s Division 1 Championship in Lebanon, where the country&amp;rsquo;s top basketball teams compete for the national title. With high-level performances, fierce rivalries, and passionate fans, the league represents the pinnacle of Lebanese basketball and the ultimate stage for the nation&amp;rsquo;s best talent</desc>
+ </programme>
+ <programme start="20270106235900 +0200" stop="20270107073000 +0200" channel="mtv.lebanon">
+   <title>Midnight News</title>
+   <desc>Midnight News</desc>
+ </programme>
+ <programme start="20270107073000 +0200" stop="20270107080000 +0200" channel="mtv.lebanon">
+   <title>Press Review</title>
+   <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
+ </programme>
+ <programme start="20270107080000 +0200" stop="20270107093500 +0200" channel="mtv.lebanon">
+   <title>Morning News</title>
+   <desc>Start your day with all the important developments through the morning bulletin</desc>
+ </programme>
+ <programme start="20270107093500 +0200" stop="20270107140000 +0200" channel="mtv.lebanon">
+   <title>Enta w Hazzak</title>
+   <desc>Prizes and cash are up on Enta w hazzak.</desc>
+ </programme>
+ <programme start="20270107140000 +0200" stop="20270107150000 +0200" channel="mtv.lebanon">
+   <title>Midday News</title>
+   <desc>The midday bulletin that keeps you up to date on all political, social, economic and sport events</desc>
+ </programme>
+ <programme start="20270107150000 +0200" stop="20270107194500 +0200" channel="mtv.lebanon">
+   <title>Enta w Hazzak</title>
+   <desc>Prizes and cash are up on Enta w hazzak.</desc>
+ </programme>
+ <programme start="20270107194500 +0200" stop="20270107203000 +0200" channel="mtv.lebanon">
+   <title>Prime Time News</title>
+   <desc>The evening bulletin that provides you with a complete news roundup of the day in reports and fixed segments</desc>
+ </programme>
+ <programme start="20270107203000 +0200" stop="20270107231500 +0200" channel="mtv.lebanon">
+   <title>Michel Hayek</title>
+   <desc>Michel Hayek's predictions for the new years at local, international, economic, political and social levels</desc>
+ </programme>
+ <programme start="20270107231500 +0200" stop="20270108001500 +0200" channel="mtv.lebanon">
+   <title>Enta w Hazzak</title>
+   <desc>Prizes and cash are up on Enta w hazzak.</desc>
+ </programme>
+ <channel id="c5c6a54fbd0328b108453e2537b7eee1">
+   <display-name>Caracol Mix</display-name>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c5c6a54fbd0328b108453e2537b7eee1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1774999084418_CMIX_Info_Hud_Log_260x147.png" />
+   <lcn>5094</lcn>
+ </channel>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101130000 +0000" stop="20270101140000 +0000">
+   <title>La saga, negocio de familia</title>
+   <sub-title>La saga, negocio de familia</sub-title>
+   <desc>Armando sobrevive a un atentado organizado por Ernesto. Manuel y Tito preparan el rescate de Elena.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3f9670c7a081b530b89c85dedb12b6d9/rokuFeed/assets/5ce66f4bfaca5679b0145f6b6c8ec31c.jpg" />
+   <episode-num system="onscreen">S01E32</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101140000 +0000" stop="20270101150000 +0000">
+   <title>Los canarios</title>
+   <sub-title>Los canarios</sub-title>
+   <desc>Evaristo termina en la cÃ¡rcel y Gabriela se decepciona mientras Rocky es secuestrado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/937a36055ccd08b712b0be7ceb089d46/rokuFeed/assets/2867d1215d32509db88dfd128aecec56.jpg" />
+   <episode-num system="onscreen">S01E16</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101150000 +0000" stop="20270101160000 +0000">
+   <title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</title>
+   <sub-title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</sub-title>
+   <desc>Fidel despierta y busca el perdÃ³n de Lorenza, mientras Juancho descubre un tesoro oculto de su infancia.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
+   <episode-num system="onscreen">S01E47</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101160000 +0000" stop="20270101170000 +0000">
+   <title>Dulce Amor</title>
+   <sub-title>Dulce Amor</sub-title>
+   <desc>Natalia y MartÃ­n quedan atrapados en un hotel mientras aumentan las dudas sobre Rodrigo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
+   <episode-num system="onscreen">S01E36</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101170000 +0000" stop="20270101180000 +0000">
+   <title>Pecados capitales</title>
+   <sub-title>Pecados capitales</sub-title>
+   <desc>Milena confirma su embarazo y Hortensia sufre un rechazo amoroso mientras se acerca la boda de Esperanza.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
+   <episode-num system="onscreen">S01E27</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101180000 +0000" stop="20270101190000 +0000">
+   <title>La Gloria de Lucho</title>
+   <sub-title>La Gloria de Lucho</sub-title>
+   <desc>Milena es secuestrada, Lucho lidera una protesta y Lady busca a Cesar para hablar de su embarazo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8edf54445a559022b8c936e9d9cadb08/rokuFeed/assets/e915a23aae2e57e4874931b5761f9a81.jpg" />
+   <episode-num system="onscreen">S01E22</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101190000 +0000" stop="20270101200000 +0000">
+   <title>El Secretario</title>
+   <sub-title>El Secretario</sub-title>
+   <desc>Antonia busca salvar a Copito de la quiebra, mientras Mario y Paola descubren que su camiÃ³n fue robado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0d89f2515814e6cfc1792f2d56bcb381/rokuFeed/assets/135630df740759659615887dd5167e33.jpg" />
+   <episode-num system="onscreen">S01E28</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101200000 +0000" stop="20270101210000 +0000">
+   <title>La saga, negocio de familia</title>
+   <sub-title>La saga, negocio de familia</sub-title>
+   <desc>Armando sobrevive a un atentado organizado por Ernesto. Manuel y Tito preparan el rescate de Elena.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3f9670c7a081b530b89c85dedb12b6d9/rokuFeed/assets/5ce66f4bfaca5679b0145f6b6c8ec31c.jpg" />
+   <episode-num system="onscreen">S01E32</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101210000 +0000" stop="20270101220000 +0000">
+   <title>Los canarios</title>
+   <sub-title>Los canarios</sub-title>
+   <desc>Rocky es rescatado y Gabriela descubre que otra mujer la reemplaza en su escena.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/937a36055ccd08b712b0be7ceb089d46/rokuFeed/assets/2867d1215d32509db88dfd128aecec56.jpg" />
+   <episode-num system="onscreen">S01E17</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101220000 +0000" stop="20270101230000 +0000">
+   <title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</title>
+   <sub-title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</sub-title>
+   <desc>Pompeya huye de su boda al ocultar un secreto, mientras Pipe sorprende a su familia con una decisiÃ³n.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
+   <episode-num system="onscreen">S01E48</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270101230000 +0000" stop="20270102000000 +0000">
+   <title>Dulce Amor</title>
+   <sub-title>Dulce Amor</sub-title>
+   <desc>Amores, celos y secretos salen a la luz mientras Natalia cuestiona su futuro con Rodrigo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
+   <episode-num system="onscreen">S01E37</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102000000 +0000" stop="20270102010000 +0000">
+   <title>Pecados capitales</title>
+   <sub-title>Pecados capitales</sub-title>
+   <desc>Esperanza y Philippe se casan, mientras Hortensia enfrenta el rechazo de Ricardo y Caridad despierta celos.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
+   <episode-num system="onscreen">S01E28</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102010000 +0000" stop="20270102020000 +0000">
+   <title>La Gloria de Lucho</title>
+   <sub-title>La Gloria de Lucho</sub-title>
+   <desc>Cesar rechaza a Lady, Milena escapa de su esposo y Lucho gana apoyo polÃ­tico tras liderar una protesta.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8edf54445a559022b8c936e9d9cadb08/rokuFeed/assets/e915a23aae2e57e4874931b5761f9a81.jpg" />
+   <episode-num system="onscreen">S01E23</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102020000 +0000" stop="20270102030000 +0000">
+   <title>El Secretario</title>
+   <sub-title>El Secretario</sub-title>
+   <desc>FÃ©lix y Lorena hacen pÃºblico su romance, mientras Antonia busca inversionistas para salvar a Copito.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0d89f2515814e6cfc1792f2d56bcb381/rokuFeed/assets/135630df740759659615887dd5167e33.jpg" />
+   <episode-num system="onscreen">S01E29</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102030000 +0000" stop="20270102040000 +0000">
+   <title>La saga, negocio de familia</title>
+   <sub-title>La saga, negocio de familia</sub-title>
+   <desc>Ernesto es investigado por el atentado contra Armando, mientras Clemencia se distancia de TeÃ³filo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3f9670c7a081b530b89c85dedb12b6d9/rokuFeed/assets/5ce66f4bfaca5679b0145f6b6c8ec31c.jpg" />
+   <episode-num system="onscreen">S01E33</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102040000 +0000" stop="20270102050000 +0000">
+   <title>Tu Voz EstÃ©reo</title>
+   <sub-title>Tu Voz EstÃ©reo</sub-title>
+   <desc>Un inesperado tesoro convierte la tranquilidad de una pareja en una pesadilla.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f106b807fa6263ec710d2f50a22df8db/rokuFeed/assets/bc96d83354045a9aa6370235a6ca2201.jpg" />
+   <episode-num system="onscreen">S01E47</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102050000 +0000" stop="20270102060000 +0000">
+   <title>Tu Voz EstÃ©reo</title>
+   <sub-title>Tu Voz EstÃ©reo</sub-title>
+   <desc>La influencia de un grupo peligroso aparta a Herly de sus sueÃ±os y su familia.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f106b807fa6263ec710d2f50a22df8db/rokuFeed/assets/bc96d83354045a9aa6370235a6ca2201.jpg" />
+   <episode-num system="onscreen">S01E52</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102060000 +0000" stop="20270102070000 +0000">
+   <title>Tu Voz EstÃ©reo</title>
+   <sub-title>Tu Voz EstÃ©reo</sub-title>
+   <desc>Tulio vence el maltrato, alcanza su sueÃ±o deportivo y encuentra un nuevo amor.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f106b807fa6263ec710d2f50a22df8db/rokuFeed/assets/bc96d83354045a9aa6370235a6ca2201.jpg" />
+   <episode-num system="onscreen">S01E46</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102070000 +0000" stop="20270102080000 +0000">
+   <title>Los canarios</title>
+   <sub-title>Los canarios</sub-title>
+   <desc>Evaristo termina en la cÃ¡rcel y Gabriela se decepciona mientras Rocky es secuestrado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/937a36055ccd08b712b0be7ceb089d46/rokuFeed/assets/2867d1215d32509db88dfd128aecec56.jpg" />
+   <episode-num system="onscreen">S01E16</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102080000 +0000" stop="20270102090000 +0000">
+   <title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</title>
+   <sub-title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</sub-title>
+   <desc>Fidel despierta y busca el perdÃ³n de Lorenza, mientras Juancho descubre un tesoro oculto de su infancia.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
+   <episode-num system="onscreen">S01E47</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102090000 +0000" stop="20270102100000 +0000">
+   <title>Dulce Amor</title>
+   <sub-title>Dulce Amor</sub-title>
+   <desc>Natalia y MartÃ­n quedan atrapados en un hotel mientras aumentan las dudas sobre Rodrigo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
+   <episode-num system="onscreen">S01E36</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102100000 +0000" stop="20270102110000 +0000">
+   <title>Pecados capitales</title>
+   <sub-title>Pecados capitales</sub-title>
+   <desc>Milena confirma su embarazo y Hortensia sufre un rechazo amoroso mientras se acerca la boda de Esperanza.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
+   <episode-num system="onscreen">S01E27</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102110000 +0000" stop="20270102120000 +0000">
+   <title>La Gloria de Lucho</title>
+   <sub-title>La Gloria de Lucho</sub-title>
+   <desc>Milena es secuestrada, Lucho lidera una protesta y Lady busca a Cesar para hablar de su embarazo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8edf54445a559022b8c936e9d9cadb08/rokuFeed/assets/e915a23aae2e57e4874931b5761f9a81.jpg" />
+   <episode-num system="onscreen">S01E22</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102120000 +0000" stop="20270102130000 +0000">
+   <title>El Secretario</title>
+   <sub-title>El Secretario</sub-title>
+   <desc>Antonia busca salvar a Copito de la quiebra, mientras Mario y Paola descubren que su camiÃ³n fue robado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0d89f2515814e6cfc1792f2d56bcb381/rokuFeed/assets/135630df740759659615887dd5167e33.jpg" />
+   <episode-num system="onscreen">S01E28</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102130000 +0000" stop="20270102140000 +0000">
+   <title>La saga, negocio de familia</title>
+   <sub-title>La saga, negocio de familia</sub-title>
+   <desc>Armando sobrevive a un atentado organizado por Ernesto. Manuel y Tito preparan el rescate de Elena.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3f9670c7a081b530b89c85dedb12b6d9/rokuFeed/assets/5ce66f4bfaca5679b0145f6b6c8ec31c.jpg" />
+   <episode-num system="onscreen">S01E32</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102140000 +0000" stop="20270102150000 +0000">
+   <title>Los canarios</title>
+   <sub-title>Los canarios</sub-title>
+   <desc>Evaristo termina en la cÃ¡rcel y Gabriela se decepciona mientras Rocky es secuestrado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/937a36055ccd08b712b0be7ceb089d46/rokuFeed/assets/2867d1215d32509db88dfd128aecec56.jpg" />
+   <episode-num system="onscreen">S01E16</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102150000 +0000" stop="20270102160000 +0000">
+   <title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</title>
+   <sub-title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</sub-title>
+   <desc>Fidel despierta y busca el perdÃ³n de Lorenza, mientras Juancho descubre un tesoro oculto de su infancia.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
+   <episode-num system="onscreen">S01E47</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102160000 +0000" stop="20270102170000 +0000">
+   <title>Dulce Amor</title>
+   <sub-title>Dulce Amor</sub-title>
+   <desc>Natalia y MartÃ­n quedan atrapados en un hotel mientras aumentan las dudas sobre Rodrigo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
+   <episode-num system="onscreen">S01E36</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102170000 +0000" stop="20270102180000 +0000">
+   <title>Pecados capitales</title>
+   <sub-title>Pecados capitales</sub-title>
+   <desc>Milena confirma su embarazo y Hortensia sufre un rechazo amoroso mientras se acerca la boda de Esperanza.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
+   <episode-num system="onscreen">S01E27</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102180000 +0000" stop="20270102190000 +0000">
+   <title>La Gloria de Lucho</title>
+   <sub-title>La Gloria de Lucho</sub-title>
+   <desc>Milena es secuestrada, Lucho lidera una protesta y Lady busca a Cesar para hablar de su embarazo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8edf54445a559022b8c936e9d9cadb08/rokuFeed/assets/e915a23aae2e57e4874931b5761f9a81.jpg" />
+   <episode-num system="onscreen">S01E22</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102190000 +0000" stop="20270102200000 +0000">
+   <title>El Secretario</title>
+   <sub-title>El Secretario</sub-title>
+   <desc>Antonia busca salvar a Copito de la quiebra, mientras Mario y Paola descubren que su camiÃ³n fue robado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0d89f2515814e6cfc1792f2d56bcb381/rokuFeed/assets/135630df740759659615887dd5167e33.jpg" />
+   <episode-num system="onscreen">S01E28</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102200000 +0000" stop="20270102210000 +0000">
+   <title>La saga, negocio de familia</title>
+   <sub-title>La saga, negocio de familia</sub-title>
+   <desc>Armando sobrevive a un atentado organizado por Ernesto. Manuel y Tito preparan el rescate de Elena.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3f9670c7a081b530b89c85dedb12b6d9/rokuFeed/assets/5ce66f4bfaca5679b0145f6b6c8ec31c.jpg" />
+   <episode-num system="onscreen">S01E32</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102210000 +0000" stop="20270102220000 +0000">
+   <title>Los canarios</title>
+   <sub-title>Los canarios</sub-title>
+   <desc>Rocky es rescatado y Gabriela descubre que otra mujer la reemplaza en su escena.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/937a36055ccd08b712b0be7ceb089d46/rokuFeed/assets/2867d1215d32509db88dfd128aecec56.jpg" />
+   <episode-num system="onscreen">S01E17</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102220000 +0000" stop="20270102230000 +0000">
+   <title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</title>
+   <sub-title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</sub-title>
+   <desc>Pompeya huye de su boda al ocultar un secreto, mientras Pipe sorprende a su familia con una decisiÃ³n.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
+   <episode-num system="onscreen">S01E48</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102230000 +0000" stop="20270103000000 +0000">
+   <title>Dulce Amor</title>
+   <sub-title>Dulce Amor</sub-title>
+   <desc>Amores, celos y secretos salen a la luz mientras Natalia cuestiona su futuro con Rodrigo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
+   <episode-num system="onscreen">S01E37</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103000000 +0000" stop="20270103010000 +0000">
+   <title>Pecados capitales</title>
+   <sub-title>Pecados capitales</sub-title>
+   <desc>Esperanza y Philippe se casan, mientras Hortensia enfrenta el rechazo de Ricardo y Caridad despierta celos.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
+   <episode-num system="onscreen">S01E28</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103010000 +0000" stop="20270103020000 +0000">
+   <title>La Gloria de Lucho</title>
+   <sub-title>La Gloria de Lucho</sub-title>
+   <desc>Cesar rechaza a Lady, Milena escapa de su esposo y Lucho gana apoyo polÃ­tico tras liderar una protesta.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8edf54445a559022b8c936e9d9cadb08/rokuFeed/assets/e915a23aae2e57e4874931b5761f9a81.jpg" />
+   <episode-num system="onscreen">S01E23</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103020000 +0000" stop="20270103030000 +0000">
+   <title>El Secretario</title>
+   <sub-title>El Secretario</sub-title>
+   <desc>FÃ©lix y Lorena hacen pÃºblico su romance, mientras Antonia busca inversionistas para salvar a Copito.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0d89f2515814e6cfc1792f2d56bcb381/rokuFeed/assets/135630df740759659615887dd5167e33.jpg" />
+   <episode-num system="onscreen">S01E29</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103030000 +0000" stop="20270103040000 +0000">
+   <title>La saga, negocio de familia</title>
+   <sub-title>La saga, negocio de familia</sub-title>
+   <desc>Ernesto es investigado por el atentado contra Armando, mientras Clemencia se distancia de TeÃ³filo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3f9670c7a081b530b89c85dedb12b6d9/rokuFeed/assets/5ce66f4bfaca5679b0145f6b6c8ec31c.jpg" />
+   <episode-num system="onscreen">S01E33</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103040000 +0000" stop="20270103050000 +0000">
+   <title>Tu Voz EstÃ©reo</title>
+   <sub-title>Tu Voz EstÃ©reo</sub-title>
+   <desc>Un inesperado tesoro convierte la tranquilidad de una pareja en una pesadilla.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f106b807fa6263ec710d2f50a22df8db/rokuFeed/assets/bc96d83354045a9aa6370235a6ca2201.jpg" />
+   <episode-num system="onscreen">S01E47</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103050000 +0000" stop="20270103060000 +0000">
+   <title>Tu Voz EstÃ©reo</title>
+   <sub-title>Tu Voz EstÃ©reo</sub-title>
+   <desc>La influencia de un grupo peligroso aparta a Herly de sus sueÃ±os y su familia.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f106b807fa6263ec710d2f50a22df8db/rokuFeed/assets/bc96d83354045a9aa6370235a6ca2201.jpg" />
+   <episode-num system="onscreen">S01E52</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103060000 +0000" stop="20270103070000 +0000">
+   <title>Tu Voz EstÃ©reo</title>
+   <sub-title>Tu Voz EstÃ©reo</sub-title>
+   <desc>Tulio vence el maltrato, alcanza su sueÃ±o deportivo y encuentra un nuevo amor.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f106b807fa6263ec710d2f50a22df8db/rokuFeed/assets/bc96d83354045a9aa6370235a6ca2201.jpg" />
+   <episode-num system="onscreen">S01E46</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103070000 +0000" stop="20270103080000 +0000">
+   <title>Los canarios</title>
+   <sub-title>Los canarios</sub-title>
+   <desc>Evaristo termina en la cÃ¡rcel y Gabriela se decepciona mientras Rocky es secuestrado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/937a36055ccd08b712b0be7ceb089d46/rokuFeed/assets/2867d1215d32509db88dfd128aecec56.jpg" />
+   <episode-num system="onscreen">S01E16</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103080000 +0000" stop="20270103090000 +0000">
+   <title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</title>
+   <sub-title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</sub-title>
+   <desc>Fidel despierta y busca el perdÃ³n de Lorenza, mientras Juancho descubre un tesoro oculto de su infancia.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
+   <episode-num system="onscreen">S01E47</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103090000 +0000" stop="20270103100000 +0000">
+   <title>Dulce Amor</title>
+   <sub-title>Dulce Amor</sub-title>
+   <desc>Natalia y MartÃ­n quedan atrapados en un hotel mientras aumentan las dudas sobre Rodrigo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
+   <episode-num system="onscreen">S01E36</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103100000 +0000" stop="20270103110000 +0000">
+   <title>Pecados capitales</title>
+   <sub-title>Pecados capitales</sub-title>
+   <desc>Milena confirma su embarazo y Hortensia sufre un rechazo amoroso mientras se acerca la boda de Esperanza.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
+   <episode-num system="onscreen">S01E27</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103110000 +0000" stop="20270103120000 +0000">
+   <title>La Gloria de Lucho</title>
+   <sub-title>La Gloria de Lucho</sub-title>
+   <desc>Milena es secuestrada, Lucho lidera una protesta y Lady busca a Cesar para hablar de su embarazo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8edf54445a559022b8c936e9d9cadb08/rokuFeed/assets/e915a23aae2e57e4874931b5761f9a81.jpg" />
+   <episode-num system="onscreen">S01E22</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103120000 +0000" stop="20270103130000 +0000">
+   <title>El Secretario</title>
+   <sub-title>El Secretario</sub-title>
+   <desc>Antonia busca salvar a Copito de la quiebra, mientras Mario y Paola descubren que su camiÃ³n fue robado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0d89f2515814e6cfc1792f2d56bcb381/rokuFeed/assets/135630df740759659615887dd5167e33.jpg" />
+   <episode-num system="onscreen">S01E28</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103130000 +0000" stop="20270103140000 +0000">
+   <title>La saga, negocio de familia</title>
+   <sub-title>La saga, negocio de familia</sub-title>
+   <desc>Armando sobrevive a un atentado organizado por Ernesto. Manuel y Tito preparan el rescate de Elena.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3f9670c7a081b530b89c85dedb12b6d9/rokuFeed/assets/5ce66f4bfaca5679b0145f6b6c8ec31c.jpg" />
+   <episode-num system="onscreen">S01E32</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103140000 +0000" stop="20270103150000 +0000">
+   <title>Los canarios</title>
+   <sub-title>Los canarios</sub-title>
+   <desc>Evaristo termina en la cÃ¡rcel y Gabriela se decepciona mientras Rocky es secuestrado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/937a36055ccd08b712b0be7ceb089d46/rokuFeed/assets/2867d1215d32509db88dfd128aecec56.jpg" />
+   <episode-num system="onscreen">S01E16</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103150000 +0000" stop="20270103160000 +0000">
+   <title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</title>
+   <sub-title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</sub-title>
+   <desc>Fidel despierta y busca el perdÃ³n de Lorenza, mientras Juancho descubre un tesoro oculto de su infancia.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
+   <episode-num system="onscreen">S01E47</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103160000 +0000" stop="20270103170000 +0000">
+   <title>Dulce Amor</title>
+   <sub-title>Dulce Amor</sub-title>
+   <desc>Natalia y MartÃ­n quedan atrapados en un hotel mientras aumentan las dudas sobre Rodrigo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
+   <episode-num system="onscreen">S01E36</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103170000 +0000" stop="20270103180000 +0000">
+   <title>Pecados capitales</title>
+   <sub-title>Pecados capitales</sub-title>
+   <desc>Milena confirma su embarazo y Hortensia sufre un rechazo amoroso mientras se acerca la boda de Esperanza.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
+   <episode-num system="onscreen">S01E27</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103180000 +0000" stop="20270103190000 +0000">
+   <title>La Gloria de Lucho</title>
+   <sub-title>La Gloria de Lucho</sub-title>
+   <desc>Milena es secuestrada, Lucho lidera una protesta y Lady busca a Cesar para hablar de su embarazo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8edf54445a559022b8c936e9d9cadb08/rokuFeed/assets/e915a23aae2e57e4874931b5761f9a81.jpg" />
+   <episode-num system="onscreen">S01E22</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103190000 +0000" stop="20270103200000 +0000">
+   <title>El Secretario</title>
+   <sub-title>El Secretario</sub-title>
+   <desc>Antonia busca salvar a Copito de la quiebra, mientras Mario y Paola descubren que su camiÃ³n fue robado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0d89f2515814e6cfc1792f2d56bcb381/rokuFeed/assets/135630df740759659615887dd5167e33.jpg" />
+   <episode-num system="onscreen">S01E28</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103200000 +0000" stop="20270103210000 +0000">
+   <title>La saga, negocio de familia</title>
+   <sub-title>La saga, negocio de familia</sub-title>
+   <desc>Armando sobrevive a un atentado organizado por Ernesto. Manuel y Tito preparan el rescate de Elena.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3f9670c7a081b530b89c85dedb12b6d9/rokuFeed/assets/5ce66f4bfaca5679b0145f6b6c8ec31c.jpg" />
+   <episode-num system="onscreen">S01E32</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103210000 +0000" stop="20270103220000 +0000">
+   <title>Los canarios</title>
+   <sub-title>Los canarios</sub-title>
+   <desc>Rocky es rescatado y Gabriela descubre que otra mujer la reemplaza en su escena.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/937a36055ccd08b712b0be7ceb089d46/rokuFeed/assets/2867d1215d32509db88dfd128aecec56.jpg" />
+   <episode-num system="onscreen">S01E17</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103220000 +0000" stop="20270103230000 +0000">
+   <title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</title>
+   <sub-title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</sub-title>
+   <desc>Pompeya huye de su boda al ocultar un secreto, mientras Pipe sorprende a su familia con una decisiÃ³n.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
+   <episode-num system="onscreen">S01E48</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270103230000 +0000" stop="20270104000000 +0000">
+   <title>Dulce Amor</title>
+   <sub-title>Dulce Amor</sub-title>
+   <desc>Amores, celos y secretos salen a la luz mientras Natalia cuestiona su futuro con Rodrigo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
+   <episode-num system="onscreen">S01E37</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104000000 +0000" stop="20270104010000 +0000">
+   <title>Pecados capitales</title>
+   <sub-title>Pecados capitales</sub-title>
+   <desc>Esperanza y Philippe se casan, mientras Hortensia enfrenta el rechazo de Ricardo y Caridad despierta celos.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
+   <episode-num system="onscreen">S01E28</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104010000 +0000" stop="20270104020000 +0000">
+   <title>La Gloria de Lucho</title>
+   <sub-title>La Gloria de Lucho</sub-title>
+   <desc>Cesar rechaza a Lady, Milena escapa de su esposo y Lucho gana apoyo polÃ­tico tras liderar una protesta.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8edf54445a559022b8c936e9d9cadb08/rokuFeed/assets/e915a23aae2e57e4874931b5761f9a81.jpg" />
+   <episode-num system="onscreen">S01E23</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104020000 +0000" stop="20270104030000 +0000">
+   <title>El Secretario</title>
+   <sub-title>El Secretario</sub-title>
+   <desc>FÃ©lix y Lorena hacen pÃºblico su romance, mientras Antonia busca inversionistas para salvar a Copito.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0d89f2515814e6cfc1792f2d56bcb381/rokuFeed/assets/135630df740759659615887dd5167e33.jpg" />
+   <episode-num system="onscreen">S01E29</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104030000 +0000" stop="20270104040000 +0000">
+   <title>La saga, negocio de familia</title>
+   <sub-title>La saga, negocio de familia</sub-title>
+   <desc>Ernesto es investigado por el atentado contra Armando, mientras Clemencia se distancia de TeÃ³filo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3f9670c7a081b530b89c85dedb12b6d9/rokuFeed/assets/5ce66f4bfaca5679b0145f6b6c8ec31c.jpg" />
+   <episode-num system="onscreen">S01E33</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104040000 +0000" stop="20270104050000 +0000">
+   <title>Tu Voz EstÃ©reo</title>
+   <sub-title>Tu Voz EstÃ©reo</sub-title>
+   <desc>Un inesperado tesoro convierte la tranquilidad de una pareja en una pesadilla.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f106b807fa6263ec710d2f50a22df8db/rokuFeed/assets/bc96d83354045a9aa6370235a6ca2201.jpg" />
+   <episode-num system="onscreen">S01E47</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104050000 +0000" stop="20270104060000 +0000">
+   <title>Tu Voz EstÃ©reo</title>
+   <sub-title>Tu Voz EstÃ©reo</sub-title>
+   <desc>La influencia de un grupo peligroso aparta a Herly de sus sueÃ±os y su familia.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f106b807fa6263ec710d2f50a22df8db/rokuFeed/assets/bc96d83354045a9aa6370235a6ca2201.jpg" />
+   <episode-num system="onscreen">S01E52</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104060000 +0000" stop="20270104070000 +0000">
+   <title>Tu Voz EstÃ©reo</title>
+   <sub-title>Tu Voz EstÃ©reo</sub-title>
+   <desc>Tulio vence el maltrato, alcanza su sueÃ±o deportivo y encuentra un nuevo amor.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f106b807fa6263ec710d2f50a22df8db/rokuFeed/assets/bc96d83354045a9aa6370235a6ca2201.jpg" />
+   <episode-num system="onscreen">S01E46</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104070000 +0000" stop="20270104080000 +0000">
+   <title>Los canarios</title>
+   <sub-title>Los canarios</sub-title>
+   <desc>Evaristo termina en la cÃ¡rcel y Gabriela se decepciona mientras Rocky es secuestrado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/937a36055ccd08b712b0be7ceb089d46/rokuFeed/assets/2867d1215d32509db88dfd128aecec56.jpg" />
+   <episode-num system="onscreen">S01E16</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104080000 +0000" stop="20270104090000 +0000">
+   <title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</title>
+   <sub-title>Â¿DÃ³nde carajos estÃ¡ UmaÃ±a?</sub-title>
+   <desc>Fidel despierta y busca el perdÃ³n de Lorenza, mientras Juancho descubre un tesoro oculto de su infancia.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
+   <episode-num system="onscreen">S01E47</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104090000 +0000" stop="20270104100000 +0000">
+   <title>Dulce Amor</title>
+   <sub-title>Dulce Amor</sub-title>
+   <desc>Natalia y MartÃ­n quedan atrapados en un hotel mientras aumentan las dudas sobre Rodrigo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
+   <episode-num system="onscreen">S01E36</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104100000 +0000" stop="20270104110000 +0000">
+   <title>Pecados capitales</title>
+   <sub-title>Pecados capitales</sub-title>
+   <desc>Milena confirma su embarazo y Hortensia sufre un rechazo amoroso mientras se acerca la boda de Esperanza.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
+   <episode-num system="onscreen">S01E27</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104110000 +0000" stop="20270104120000 +0000">
+   <title>La Gloria de Lucho</title>
+   <sub-title>La Gloria de Lucho</sub-title>
+   <desc>Milena es secuestrada, Lucho lidera una protesta y Lady busca a Cesar para hablar de su embarazo.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8edf54445a559022b8c936e9d9cadb08/rokuFeed/assets/e915a23aae2e57e4874931b5761f9a81.jpg" />
+   <episode-num system="onscreen">S01E22</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
+ <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270104120000 +0000" stop="20270104130000 +0000">
+   <title>El Secretario</title>
+   <sub-title>El Secretario</sub-title>
+   <desc>Antonia busca salvar a Copito de la quiebra, mientras Mario y Paola descubren que su camiÃ³n fue robado.</desc>
+   <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0d89f2515814e6cfc1792f2d56bcb381/rokuFeed/assets/135630df740759659615887dd5167e33.jpg" />
+   <episode-num system="onscreen">S01E28</episode-num>
+   <rating system="USA Parental Rating">TVPG</rating>
+ </programme>
 </tv>
