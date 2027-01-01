@@ -140,7 +140,7 @@ def fetch_caracol_elements():
     print("Fetching Caracol Mix schedule...")
     payload = fetch_bytes(CARACOL_URL)
 
-    if payload[:2] == b"\\x1f\\x8b":
+    if payload[:2] == b"\x1f\x8b":
         payload = gzip.decompress(payload)
 
     source_root = ET.fromstring(payload)
