@@ -119,11 +119,13 @@ def format_xmltv_time(value):
     return value.strftime("%Y%m%d%H%M%S %z")
 
 
-def build_mtv_elements(root, programmes):
+def build_mtv_channel(root):
     channel = ET.SubElement(root, "channel", {"id": MTV_CHANNEL_ID})
     ET.SubElement(channel, "display-name").text = "MTV Lebanon"
     ET.SubElement(channel, "display-name").text = "MTV Lebanon HD"
 
+
+def build_mtv_elements(root, programmes):
     for programme in programmes:
         element = ET.SubElement(root, "programme", {
             "start": format_xmltv_time(programme["start"]),
@@ -174,8 +176,12 @@ def write_combined_xml(mtv_programmes, caracol_channel, caracol_programmes):
         "generator-info-name": "My Custom MTV Lebanon and Caracol Mix EPG"
     })
 
-    build_mtv_elements(root, mtv_programmes)
+    # Declare every channel before writing any programme entries.
+    build_mtv_channel(root)
     root.append(caracol_channel)
+
+    # Preserve the existing MTV and Caracol programme data unchanged.
+    build_mtv_elements(root, mtv_programmes)
 
     for programme in caracol_programmes:
         root.append(programme)
