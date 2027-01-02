@@ -4,6 +4,11 @@
     <display-name>MTV Lebanon</display-name>
     <display-name>MTV Lebanon HD</display-name>
   </channel>
+  <channel id="c5c6a54fbd0328b108453e2537b7eee1">
+    <display-name>Caracol Mix</display-name>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c5c6a54fbd0328b108453e2537b7eee1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1774999084418_CMIX_Info_Hud_Log_260x147.png" />
+    <lcn>5094</lcn>
+  </channel>
   <programme start="20270102073000 +0200" stop="20270102080000 +0200" channel="mtv.lebanon">
     <title>Press Review</title>
     <desc>Daily roundup of major newspaper headlines and stories of the day.</desc>
@@ -365,35 +370,6 @@ It&amp;rsquo;s a story about love, cultural clash, generational conflict, and ho
   <programme start="20270108235900 +0200" stop="20270109005900 +0200" channel="mtv.lebanon">
     <title>Midnight News</title>
     <desc>Midnight News</desc>
-  </programme>
-  <channel id="c5c6a54fbd0328b108453e2537b7eee1">
-    <display-name>Caracol Mix</display-name>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c5c6a54fbd0328b108453e2537b7eee1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1774999084418_CMIX_Info_Hud_Log_260x147.png" />
-    <lcn>5094</lcn>
-  </channel>
-  <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102080000 +0000" stop="20270102090000 +0000">
-    <title>¿Dónde carajos está Umaña?</title>
-    <sub-title>¿Dónde carajos está Umaña?</sub-title>
-    <desc>Fidel despierta y busca el perdón de Lorenza, mientras Juancho descubre un tesoro oculto de su infancia.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
-    <episode-num system="onscreen">S01E47</episode-num>
-    <rating system="USA Parental Rating">TVPG</rating>
-  </programme>
-  <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102090000 +0000" stop="20270102100000 +0000">
-    <title>Dulce Amor</title>
-    <sub-title>Dulce Amor</sub-title>
-    <desc>Natalia y Martín quedan atrapados en un hotel mientras aumentan las dudas sobre Rodrigo.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
-    <episode-num system="onscreen">S01E36</episode-num>
-    <rating system="USA Parental Rating">TVPG</rating>
-  </programme>
-  <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102100000 +0000" stop="20270102110000 +0000">
-    <title>Pecados capitales</title>
-    <sub-title>Pecados capitales</sub-title>
-    <desc>Milena confirma su embarazo y Hortensia sufre un rechazo amoroso mientras se acerca la boda de Esperanza.</desc>
-    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
-    <episode-num system="onscreen">S01E27</episode-num>
-    <rating system="USA Parental Rating">TVPG</rating>
   </programme>
   <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270102110000 +0000" stop="20270102120000 +0000">
     <title>La Gloria de Lucho</title>
@@ -945,6 +921,30 @@ It&amp;rsquo;s a story about love, cultural clash, generational conflict, and ho
     <desc>Evaristo termina en la cárcel y Gabriela se decepciona mientras Rocky es secuestrado.</desc>
     <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/937a36055ccd08b712b0be7ceb089d46/rokuFeed/assets/2867d1215d32509db88dfd128aecec56.jpg" />
     <episode-num system="onscreen">S01E16</episode-num>
+    <rating system="USA Parental Rating">TVPG</rating>
+  </programme>
+  <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270105080000 +0000" stop="20270105090000 +0000">
+    <title>¿Dónde carajos está Umaña?</title>
+    <sub-title>¿Dónde carajos está Umaña?</sub-title>
+    <desc>Fidel despierta y busca el perdón de Lorenza, mientras Juancho descubre un tesoro oculto de su infancia.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4936de7e13b48cde04fd5cd1c3fb0dc9/rokuFeed/assets/35d91e3901a35983968bf039f25f1d4c.jpg" />
+    <episode-num system="onscreen">S01E47</episode-num>
+    <rating system="USA Parental Rating">TVPG</rating>
+  </programme>
+  <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270105090000 +0000" stop="20270105100000 +0000">
+    <title>Dulce Amor</title>
+    <sub-title>Dulce Amor</sub-title>
+    <desc>Natalia y Martín quedan atrapados en un hotel mientras aumentan las dudas sobre Rodrigo.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/47c307d3670f692e7fd1915cde44cfb0/rokuFeed/assets/f43ffbda04075520968f963d14e75d3b.jpg" />
+    <episode-num system="onscreen">S01E36</episode-num>
+    <rating system="USA Parental Rating">TVPG</rating>
+  </programme>
+  <programme channel="c5c6a54fbd0328b108453e2537b7eee1" start="20270105100000 +0000" stop="20270105110000 +0000">
+    <title>Pecados capitales</title>
+    <sub-title>Pecados capitales</sub-title>
+    <desc>Milena confirma su embarazo y Hortensia sufre un rechazo amoroso mientras se acerca la boda de Esperanza.</desc>
+    <icon src="https://images.sr.roku.com/idType/roku-trc/context/trc/id/afeccc7ea810d6cc5a273f15f56f45e3/rokuFeed/assets/29bd8ff06a575c3bace306c9ce3d6d35.jpg" />
+    <episode-num system="onscreen">S01E27</episode-num>
     <rating system="USA Parental Rating">TVPG</rating>
   </programme>
 </tv>
